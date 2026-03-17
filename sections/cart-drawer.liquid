@@ -53,6 +53,15 @@
                     {%- render 'item-cart', item: item, form_id: form_id, gift_wrap_pr_id: gift_wrap_pr_id -%}
                   {%- endfor -%}
                 </form>
+                {%- if section.settings.show_add_one_more_upsell and cart.item_count == 1 -%}
+                  {%- assign single_item = cart.items | first -%}
+                  <div class="hdt-mini-cart__add-more hdt-s-text hdt-text-center hdt-p-3 hdt-mt-2" style="background: var(--color-scheme-background, #f5f5f5); border-radius: 8px;">
+                    <a href="{{ single_item.url }}" class="hdt-inline-flex hdt-align-center hdt-justify-center hdt-gap-2 hdt-font-semibold hdt-s-text">
+                      <span>{{ section.settings.add_one_more_upsell_message | default: 'Add 1 more & save 10%' }}</span>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 64 64" fill="currentColor"><path d="M12,56.43,36.48,32,12,7.52,19.53,0,51.61,32,19.53,64Z"/></svg>
+                    </a>
+                  </div>
+                {%- endif -%}
               </div>
               {%- render 'cart-complementary' -%}
             {%- endif -%}
@@ -476,6 +485,23 @@
       "label": "t:sections.mini-cart.settings.discount_error_message.label",
       "default": "Enter a valid discount code",
       "visible_if": "{{ section.settings.show_cart_discount }}"
+    },
+    {
+      "type": "header",
+      "content": "Add one more upsell"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_add_one_more_upsell",
+      "label": "Show \"Add 1 more & save 10%\" when cart has 1 item",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "add_one_more_upsell_message",
+      "label": "Upsell message",
+      "default": "Add 1 more & save 10%",
+      "info": "Shown when cart has exactly one item. Link goes to that product to add another."
     },
     {
       "type": "header",
