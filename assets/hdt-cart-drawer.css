@@ -16,14 +16,14 @@ cart-items-component {
 }
 #CartDrawer .hdt-progress-bar {
   height: 0.4rem;
-  background-color: rgb(var(--color-line-border));
+  background-color: #e2e2e2;
   margin: 1.4rem 0 1rem;
 }
 #CartDrawer .hdt-progress-bar:before{content:none}
 #CartDrawer .hdt-progress-bar >div{
   height: 100%;
   transition: all .5s ease;
-  background: rgb(var(--progress-bar));
+  background: #94559D;
 }
 .hdt-mini-cart__threshold{
   padding: 1.8rem 0 1.6rem;
@@ -41,20 +41,20 @@ cart-items-component {
   height: 100%;
 }
 .hdt-free-shipping-bar-icon{
-  width: 3.6rem;
+  width: 2.6rem;
   height: 2.6rem;
-  color:rgb(var(--progress-bar));
-  border: 0.1rem solid rgb(var(--progress-bar));
-  border-radius: var(--radius-xs);
+  color: #94559d;
+  /* border: 0.1rem solid rgb(var(--progress-bar));
+  border-radius: var(--radius-xs); */
   top:50%;
   transform: translateY(-50%);
 }
 [data-hdt-percent="0.0"] .hdt-free-shipping-bar-icon{
  left: 100%;
 }
-[data-hdt-percent="1"] .hdt-free-shipping-bar-icon{
-  background: rgb(var(--progress-bar));
-  color: rgb(var(--color-background));
+[data-hdt-percent="1"] .hdt-free-shipping-bar-icon {
+  background: #faf7f2;
+  color: #94559D;
 }
 #CartDrawer .hdt-progress-msg{
   margin-top: 1.8rem;

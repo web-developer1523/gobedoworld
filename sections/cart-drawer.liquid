@@ -34,7 +34,7 @@
       {%- endif -%}
       <cart-items-component class="hdt-mini-cart__wrap hdt-flex hdt-flex-col">
         <div class="hdt-mini-cart__main hdt-relative" ref="cart-items">
-          <div data-hdt-scroll-me class="hdt-mini-cart__sroll hdt-current-scrollbar hdt-full-width-link">
+          <div data-hdt-scroll-me class="hdt-mini-cart__sroll hdt-current-scrollbar">
             {%- if cart == empty -%}
               <div class="hdt-mini-cart__emty hdt-text-center">
                 <h3 class="hdt-mini-cart__emty-heading hdt-text-10xl hdt-font-normal">{{ 'sections.cart.empty' | t }}</h3>
@@ -55,7 +55,7 @@
                 </form>
                 {%- if section.settings.show_add_one_more_upsell and cart.item_count == 1 -%}
                   {%- assign single_item = cart.items | first -%}
-                  <div class="hdt-mini-cart__add-more hdt-s-text hdt-text-center hdt-p-3 hdt-mt-2" style="background: var(--color-scheme-background, #f5f5f5); border-radius: 8px;">
+                  <div class="hdt-mini-cart__add-more hdt-s-text hdt-text-center hdt-p-3 hdt-mt-2" style="border-radius: 8px;">
                     <a href="{{ single_item.url }}" class="hdt-inline-flex hdt-align-center hdt-justify-center hdt-gap-2 hdt-font-semibold hdt-s-text">
                       <span>{{ section.settings.add_one_more_upsell_message | default: 'Add 1 more & save 10%' }}</span>
                       <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 64 64" fill="currentColor"><path d="M12,56.43,36.48,32,12,7.52,19.53,0,51.61,32,19.53,64Z"/></svg>
