@@ -1,0 +1,282 @@
+<!-- sections/trust-bar.liquid - Add trust bar -->
+{%- style -%}
+  #shopify-section-{{ section.id }} {
+    --trust-bar-pt: {{ section.settings.padding_top }}px;
+    --trust-bar-pb: {{ section.settings.padding_bottom }}px;
+    --trust-bar-badge-size: {{ section.settings.badge_size }}px;
+    --trust-bar-badge-gap: {{ section.settings.badge_gap }}px;
+    --trust-bar-font-size: {{ section.settings.text_size }}px;
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar {
+    padding-top: var(--trust-bar-pt);
+    padding-bottom: var(--trust-bar-pb);
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-icon {
+    width: var(--trust-bar-badge-size);
+    height: var(--trust-bar-badge-size);
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-icon svg {
+    width: 100%;
+    height: 100%;
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-label {
+    font-size: var(--trust-bar-font-size);
+    margin-top: 8px;
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-circle svg,
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-circle .hdt-trust-bar__icon {
+    fill: currentColor;
+    color: inherit;
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__list {
+    gap: var(--trust-bar-badge-gap);
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-circle {
+    background-color: {{ section.settings.badge_bg }};
+    color: {{ section.settings.badge_icon_color }};
+  }
+  #shopify-section-{{ section.id }} .hdt-trust-bar__badge-label {
+    color: {{ section.settings.badge_text_color }};
+  }
+{%- endstyle -%}
+
+<div id="trust-bar-{{ section.id }}" class="hdt-trust-bar hdt-s-inner hdt-s-gradient" color-scheme="{{ section.settings.color_scheme }}" hdt-reveal="fade-in">
+  <div class="hdt-container{% if section.settings.full_width %}-full{% endif %}">
+    {%- if section.blocks.size > 0 -%}
+      <div class="hdt-trust-bar__wrap hdt-flex hdt-flex-wrap hdt-align-center hdt-justify-{{ section.settings.alignment }} hdt-text-{{ section.settings.alignment }} hdt-trust-bar__list">
+        {%- for block in section.blocks -%}
+          {%- if block.settings.label != blank or block.settings.icon != 'none' -%}
+            <div class="hdt-trust-bar__badge hdt-flex hdt-flex-col hdt-align-center" {{ block.shopify_attributes }}>
+              <div class="hdt-trust-bar__badge-circle hdt-flex hdt-align-center hdt-justify-center hdt-radius-full hdt-trust-bar__badge-icon">
+                {%- case block.settings.icon -%}
+                  {%- when 'leaf' -%}
+                    {%- render 'icon_theme_svg', icon_svg: 'leaf', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'leaf2' -%}
+                    {%- render 'icon_theme_svg', icon_svg: 'leaf2', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'droplet' -%}
+                    <svg class="hdt-trust-bar__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.69c0-.04-.05-.06-.07-.09-.02-.03-.05-.04-.08-.06a.524.524 0 0 0-.5 0c-.03.02-.06.03-.08.06-.02.03-.07.05-.07.09C9.58 5.2 8 8.09 8 11.5 8 15.64 10.69 19 12 19c1.31 0 4-3.36 4-7.5 0-3.41-1.58-6.3-3.25-8.81z"/></svg>
+                  {%- when 'clock' -%}
+                    {%- render 'icon_theme_svg', icon_svg: 'clock', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'health' -%}
+                    {%- render 'icon_theme_svg', icon_svg: 'health', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'skin' -%}
+                    {%- render 'icon_theme_svg', icon_svg: 'skin', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'shield' -%}
+                    {%- render 'icons', icon: 'shield', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'check' -%}
+                    {%- render 'icons', icon: 'check', class: 'hdt-trust-bar__icon' -%}
+                  {%- when 'custom' -%}
+                    {%- if block.settings.custom_svg != blank -%}
+                      <span class="hdt-trust-bar__icon hdt-trust-bar__icon-custom">{{ block.settings.custom_svg }}</span>
+                    {%- endif -%}
+                  {%- else -%}
+                    {%- if block.settings.image != blank -%}
+                      {{ block.settings.image | image_url: width: 120 | image_tag: loading: 'lazy', widths: '60, 120', class: 'hdt-trust-bar__icon-img' }}
+                    {%- endif -%}
+                {%- endcase -%}
+              </div>
+              {%- if block.settings.label != blank -%}
+                <span class="hdt-trust-bar__badge-label hdt-font-medium">{{ block.settings.label }}</span>
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Trust bar",
+  "class": "hdt-section hdt-trust-bar-section",
+  "tag": "section",
+  "max_blocks": 6,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "alignment",
+      "label": "Alignment",
+      "options": [
+        { "value": "start", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "end", "label": "Right" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "checkbox",
+      "id": "full_width",
+      "label": "Full width",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Badge style"
+    },
+    {
+      "type": "range",
+      "id": "badge_size",
+      "label": "Badge circle size",
+      "min": 32,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "default": 56
+    },
+    {
+      "type": "range",
+      "id": "badge_gap",
+      "label": "Space between badges",
+      "min": 12,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Label text size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Colors & background"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme"
+    },
+    {
+      "type": "color",
+      "id": "badge_bg",
+      "label": "Badge circle background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "badge_icon_color",
+      "label": "Badge icon color",
+      "default": "#5c4a7a"
+    },
+    {
+      "type": "color",
+      "id": "badge_text_color",
+      "label": "Badge label color",
+      "default": "#5c4a7a"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 24
+    }
+  ],
+  "blocks": [
+    {
+      "type": "badge",
+      "name": "Trust badge",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Trust badge"
+        },
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "options": [
+            { "value": "none", "label": "None" },
+            { "value": "leaf", "label": "Leaf (Naturally Sourced)" },
+            { "value": "leaf2", "label": "Leaf 2" },
+            { "value": "droplet", "label": "Droplet (Bioavailable)" },
+            { "value": "clock", "label": "Clock (Clean Label)" },
+            { "value": "health", "label": "Health" },
+            { "value": "skin", "label": "Skin" },
+            { "value": "shield", "label": "Shield" },
+            { "value": "check", "label": "Check" },
+            { "value": "custom", "label": "Custom SVG" },
+            { "value": "image", "label": "Image" }
+          ],
+          "default": "leaf"
+        },
+        {
+          "type": "liquid",
+          "id": "custom_svg",
+          "label": "Custom SVG code",
+          "info": "Only used when Icon is set to Custom SVG."
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Custom image",
+          "info": "Only used when Icon is set to Image. Replaces icon."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trust bar",
+      "settings": {
+        "alignment": "center",
+        "full_width": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": [
+        {
+          "type": "badge",
+          "settings": {
+            "label": "Naturally Sourced",
+            "icon": "leaf"
+          }
+        },
+        {
+          "type": "badge",
+          "settings": {
+            "label": "Bioavailable",
+            "icon": "droplet"
+          }
+        },
+        {
+          "type": "badge",
+          "settings": {
+            "label": "Clean Label",
+            "icon": "clock"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

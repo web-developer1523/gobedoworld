@@ -1,0 +1,344 @@
+{% style %}
+  #shopify-section-{{ section.id }}{
+    --section-pt: {{ section.settings.padding_top }}px;
+    --section-pb: {{ section.settings.padding_bottom }}px; 
+    --section-prate: {{ section.settings.padding_rate }};
+  }
+  .comparison-table {
+    max-width: 1200px;
+    margin: auto;
+    
+}
+
+/* =========================
+   Base Table Styles
+   ========================= */
+
+.comparison-scroll {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.comparison-table {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    border-bottom: 1px solid #000;
+}
+
+.cell {
+    padding: 15px;
+    border-right: 1px solid #000;
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.cell p {
+    margin: 0;
+}
+
+.cell:last-child {
+    border-right: none;
+}
+
+.label {
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =========================
+   Header Styles
+   ========================= */
+
+.header {
+    background: #fed492;
+    font-weight: bold;
+}
+
+.header .cell.label {
+    color: #000;
+}
+
+.header .gobedo {
+    background: #2b6d52;
+    color: #fff;
+}
+
+.header .other {
+    background: #e5e5e5;
+    color: #000;
+    font-size: 22px;
+}
+
+/* =========================
+   Row Colors
+   ========================= */
+
+.protein { background: #e5e5e5; }
+.fats    { background: rgb(148 85 157); color: #fff; }
+.carbs   { background: #e5e5e5; }
+.calories{ background: rgb(148 85 157); color: #fff; }
+.collagen{ background: #e5e5e5; }
+
+/* =========================
+   UI Elements
+   ========================= */
+
+.highlight {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.badge {
+    display: inline-block;
+    margin-top: 10px;
+    background: #fed492;
+    color: #000;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    line-height: 36px;
+}
+
+/* =========================
+   Mobile Scroll Behavior
+   ========================= */
+
+@media (max-width: 1023px) {
+
+    .comparison-table {
+        min-width: 900px;
+    }
+
+    .row {
+        grid-template-columns: 240px 220px 220px 220px;
+    }
+
+    .label {
+        font-size: 18px;
+    }
+
+    .highlight {
+        font-size: 18px;
+    }
+
+    .comparison-scroll::after {
+        content: "← Swipe to compare →";
+        display: block;
+        text-align: center;
+        font-size: 14px;
+        color: #666;
+        padding: 8px 0;
+    }
+}
+{% endstyle %}
+<div class="hdt-s-inner hdt-s-gradient hdt-section-spacing" color-scheme="{{ section.settings.color_scheme }}" hdt-reveal="fade-in">
+  <div class="hdt-container {%- if section.settings.section_fullwidth -%}-full{%- endif -%}">
+        <div class="comparison-scroll">
+  <div class="comparison-table">
+
+    <!-- Header -->
+    <div class="row header">
+        <div class="cell label">how do we compare in terms of:</div>
+        <div class="cell gobedo">
+            <img src="https://gobedoworld.com/cdn/shop/files/output-onlinepngtools.png"
+                 alt="GoBeDo"
+                 loading="lazy"
+                 width="100"
+                height="auto">
+                    </div>
+                    <div class="cell other">Other Protein Chips (e.g. Wilde)</div>
+                    <div class="cell other">Other Protein Chips (e.g. Quest)</div>
+                </div>
+
+                <!-- Protein -->
+                <div class="row protein">
+                    <div class="cell label">Protein</div>
+
+                    <div class="cell">
+                        <p><strong>GoBeDo has the highest protein ratio</strong></p>
+                        <p>13g protein in a 17g bag</p>
+                        <p class="highlight">70%</p>
+                        <span class="badge">#1</span>
+                    </div>
+
+                    <div class="cell">
+                        <p>Relatively high, but not like GoBeDo</p>
+                        <p>13g protein in a 38g bag</p>
+                        <p class="highlight">35%</p>
+                    </div>
+
+                    <div class="cell">
+                        <p>Rather high</p>
+                        <p>18g protein in a 32g bag</p>
+                        <p class="highlight">56%</p>
+                    </div>
+                </div>
+
+                <!-- Fats -->
+                <div class="row fats">
+                    <div class="cell label">Fats</div>
+
+                    <div class="cell">
+                        <p><strong>Very low fat</strong></p>
+                        <p>Only 1g per bag</p>
+                        <span class="badge">#1</span>
+                    </div>
+
+                    <div class="cell">
+                        <p>Not very low in fat</p>
+                        <p>13g per bag</p>
+                    </div>
+
+                    <div class="cell">
+                        <p>Not very low in fat</p>
+                        <p>6g per bag</p>
+                    </div>
+                </div>
+
+                <!-- Carbs -->
+                <div class="row carbs">
+                    <div class="cell label">Carbs</div>
+
+                    <div class="cell">
+                        <p><strong>Very low carbs</strong></p>
+                        <p>Only 1g per bag</p>
+                        <span class="badge">#1</span>
+                    </div>
+
+                    <div class="cell">
+                        <p>Not very low in carbs</p>
+                        <p>10g per bag</p>
+                    </div>
+
+                    <div class="cell">
+                        <p>Not very low in carbs</p>
+                        <p>5g per bag</p>
+                    </div>
+                </div>
+
+                <!-- Calories -->
+                <div class="row calories">
+                    <div class="cell label">Calories</div>
+
+                    <div class="cell">
+                        <p><strong>Only 70 kcal per bag</strong></p>
+                        <p>5 calories per gram of protein</p>
+                        <span class="badge">#1</span>
+                    </div>
+
+                    <div class="cell">
+                        <p>Not very low in calories</p>
+                        <p>210 kcal per bag</p>
+                        <p>~16 kcal per g protein</p>
+                    </div>
+
+                    <div class="cell">
+                        <p>Not very low in calories</p>
+                        <p>150 kcal per bag</p>
+                        <p>~8.3 kcal per g protein</p>
+                    </div>
+                </div>
+
+                <!-- Collagen -->
+                <div class="row collagen">
+                    <div class="cell label">Collagen Content</div>
+
+                    <div class="cell">
+                        <p><strong>YES! 10g collagen</strong></p>
+                        <p>Equivalent to daily needs</p>
+                        <span class="badge">#1</span>
+                    </div>
+
+                    <div class="cell">
+                        <p>No real collagen</p>
+                    </div>
+
+                    <div class="cell">
+                        <p>No real collagen</p>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+
+  </div>
+</div>
+
+
+
+{% schema %}
+{
+  "name": "custom Campare Table",
+  "tag": "section",
+  "class": "hdt-section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "section_fullwidth",
+      "label": "t:sections.all.section_fullwidth",
+      "default": false
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 52
+    },
+    {
+      "type": "range",
+      "id": "padding_rate",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "%",
+      "label": "t:sections.all.padding.padding_rate",
+      "default": 75
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom Campare Table",
+      "category": "custom Campare Table"
+    }
+  ]
+}
+{% endschema %}

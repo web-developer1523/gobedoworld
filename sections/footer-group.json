@@ -1,0 +1,99 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:sections.name_group.footer",
+  "sections": {
+    "8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43": {
+      "type": "footer",
+      "blocks": {
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-social-1": {
+          "type": "social",
+          "settings": {
+            "border-column": false,
+            "heading_sm": "",
+            "image_sm": "shopify://shop_images/output-onlinepngtools.png",
+            "link_img": "",
+            "image_w": 136,
+            "html_content": "<p>Email: <a href=\"mailto:hello@gobedoworld.com\" title=\"mailto:hello@gobedoworld.com\">hello@gobedoworld.com</a></p>",
+            "adding_border": false,
+            "btn_label": "",
+            "btn_link": "",
+            "btn_fw": "semibold",
+            "enable_social": true,
+            "socials_style": "default",
+            "socials_size": "small",
+            "padding_inner": "",
+            "custom_w_dk": "50"
+          }
+        },
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-menu-1": {
+          "type": "menu",
+          "disabled": true,
+          "settings": {
+            "border-column": false,
+            "heading_menu": "Help",
+            "menu": "",
+            "padding_inner": "",
+            "custom_w_dk": "25"
+          }
+        },
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1": {
+          "type": "newsletter",
+          "settings": {
+            "border-column": false,
+            "heading_newsletter": "Stay in the loop",
+            "text_newsletter": "<p>For new flavors of delicious collagen protein chips<br/><br/></p>",
+            "button_lb": "Subscribe",
+            "show_icon": false,
+            "btn_fw": "semibold",
+            "agree_form": false,
+            "content": "I agree with the terms and conditions",
+            "padding_inner": "",
+            "custom_w_dk": "50"
+          }
+        }
+      },
+      "block_order": [
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-social-1",
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-menu-1",
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1"
+      ],
+      "settings": {
+        "collapse": false,
+        "border-f": "none",
+        "border-ps_main": "container",
+        "heading_fs": "hdt-text-xl",
+        "text_weight": "hdt-font-medium",
+        "spacing_bt_heading": 30,
+        "text_size": "hdt-text-base",
+        "padding-t-main": 40,
+        "padding-bt-main": 40,
+        "text_copR": "© [year] <span class=\"\">GoBeDo</span>. All rights reserved.",
+        "svg": "visa,paypal,master,american_express,diners_club",
+        "height": 30,
+        "width-image_list": 200,
+        "enable_follow_on_shop": false,
+        "show_currency": false,
+        "show_language": false,
+        "show_policy": true,
+        "section_fullwidth": false,
+        "color_scheme": "scheme-6c83cdf2-d180-4d41-a281-0e5ffe8f30c1",
+        "spacing_top": 0,
+        "padding_top": 0,
+        "padding_bottom": 30,
+        "padding_rate": 100
+      }
+    }
+  },
+  "order": [
+    "8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43"
+  ]
+}

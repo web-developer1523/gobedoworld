@@ -1,0 +1,3372 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_section_t36HPc": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_bgNqt9": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_3RELCw": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 30,
+                "spacing_v_dk": 30,
+                "spacing_h_tb": 30,
+                "spacing_v_tb": 30,
+                "spacing_h_mb": 15,
+                "spacing_v_mb": 15,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "left",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "heading_UC36Fx": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>Your Daily Dose of Collagen</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h2",
+                    "font_weight": "bold",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "heading_JRL7kA": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>For Beauty & Body</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h2",
+                    "font_weight": "",
+                    "text_color": "hdt-text-secondary",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_NC3mki": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 10,
+                    "space_md": 10,
+                    "space": 10
+                  },
+                  "blocks": {}
+                },
+                "text_8WBXHr": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p><strong>The world's first collagen protein chips. All the crunch, all the flavor, all the collagen benefits in every delicious bite.</strong></p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_gEVMPb": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "group_h7Vr8E": {
+                  "type": "group",
+                  "name": "Group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "center",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 15,
+                    "width": "fit-content",
+                    "custom_width": 100,
+                    "width_mobile": "fit-content",
+                    "custom_width_mobile": 100,
+                    "colors_by_block": false,
+                    "color_scheme": "",
+                    "group_rounded": "",
+                    "padding_top": 0,
+                    "padding_bottom": 0,
+                    "padding_left": 0,
+                    "padding_right": 0,
+                    "padding_rate_mobile": 0
+                  },
+                  "blocks": {
+                    "image_GDAE4E": {
+                      "type": "_image",
+                      "name": "Image",
+                      "settings": {
+                        "image": "shopify://shop_images/glueten_free_8e7d7b7e-e8d8-43f7-b7c2-7d4edeec58f4.png",
+                        "url": "",
+                        "img_effect": "none",
+                        "b_effect": "none"
+                      },
+                      "blocks": {}
+                    },
+                    "spacer_ceMqyr": {
+                      "type": "spacer",
+                      "name": "t:blocks.spacer.name",
+                      "settings": {
+                        "direction": false,
+                        "space_lg": 50,
+                        "space_md": 50,
+                        "space": 50
+                      },
+                      "blocks": {}
+                    },
+                    "image_bPGPac": {
+                      "type": "_image",
+                      "name": "Image",
+                      "settings": {
+                        "image": "shopify://shop_images/glueten_free.png",
+                        "url": "",
+                        "img_effect": "none",
+                        "b_effect": "none"
+                      },
+                      "blocks": {}
+                    },
+                    "spacer_hMqbEa": {
+                      "type": "spacer",
+                      "name": "t:blocks.spacer.name",
+                      "settings": {
+                        "direction": false,
+                        "space_lg": 50,
+                        "space_md": 50,
+                        "space": 50
+                      },
+                      "blocks": {}
+                    },
+                    "image_bH6PHH": {
+                      "type": "_image",
+                      "name": "Image",
+                      "settings": {
+                        "image": "shopify://shop_images/kety.png",
+                        "url": "",
+                        "img_effect": "none",
+                        "b_effect": "none"
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "image_GDAE4E",
+                    "spacer_ceMqyr",
+                    "image_bPGPac",
+                    "spacer_hMqbEa",
+                    "image_bH6PHH"
+                  ]
+                },
+                "spacer_NnHTd9": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "group_bFwntx": {
+                  "type": "group",
+                  "name": "Group",
+                  "settings": {
+                    "content_direction": "column",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "center",
+                    "horizontal_alignment_flex_direction_column": "center",
+                    "vertical_alignment_flex_direction_column": "flex-start",
+                    "gap": 15,
+                    "width": "fit-content",
+                    "custom_width": 100,
+                    "width_mobile": "fit-content",
+                    "custom_width_mobile": 100,
+                    "colors_by_block": false,
+                    "color_scheme": "",
+                    "group_rounded": "",
+                    "padding_top": 0,
+                    "padding_bottom": 0,
+                    "padding_left": 0,
+                    "padding_right": 0,
+                    "padding_rate_mobile": 0
+                  },
+                  "blocks": {
+                    "button_custom_bkgwFd": {
+                      "type": "button_custom",
+                      "name": "t:blocks.button_custom.name",
+                      "settings": {
+                        "text": "SHOP COLLAGEN CHIPS",
+                        "link": "shopify://products/gobedo-collagen-protein-chips",
+                        "target": "_self",
+                        "font_family": "",
+                        "icon_width": 0,
+                        "button_style": "default",
+                        "button_effect": "sweep-to-right",
+                        "primary_color": "#94559d",
+                        "secondary_color": "#ffffff",
+                        "primary_color_hover": "#232323",
+                        "secondary_color_hover": "#ffffff",
+                        "font_size": 22,
+                        "font_weight": 700,
+                        "letter_spacing": 0,
+                        "min_height": 50,
+                        "border_radius": 8,
+                        "padding_left_right": 20,
+                        "margin_bottom": 0,
+                        "hide_on_mobile": false,
+                        "icon_width_mobile": 0,
+                        "font_size_mobile": 18,
+                        "min_height_mobile": 50,
+                        "padding_left_right_mobile": 40,
+                        "letter_spacing_mobile": 0,
+                        "margin_bottom_mobile": 0
+                      },
+                      "blocks": {}
+                    },
+                    "button_custom_bnnJ6K": {
+                      "type": "button_custom",
+                      "name": "t:blocks.button_custom.name",
+                      "settings": {
+                        "text": "HOW IT WORKS",
+                        "link": "#",
+                        "target": "_self",
+                        "font_family": "",
+                        "icon_width": 0,
+                        "button_style": "default",
+                        "button_effect": "sweep-to-right",
+                        "primary_color": "#94559d",
+                        "secondary_color": "#ffffff",
+                        "primary_color_hover": "#232323",
+                        "secondary_color_hover": "#ffffff",
+                        "font_size": 22,
+                        "font_weight": 700,
+                        "letter_spacing": 0,
+                        "min_height": 50,
+                        "border_radius": 8,
+                        "padding_left_right": 20,
+                        "margin_bottom": 0,
+                        "hide_on_mobile": false,
+                        "icon_width_mobile": 0,
+                        "font_size_mobile": 18,
+                        "min_height_mobile": 50,
+                        "padding_left_right_mobile": 50,
+                        "letter_spacing_mobile": 0,
+                        "margin_bottom_mobile": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "button_custom_bkgwFd",
+                    "button_custom_bnnJ6K"
+                  ]
+                }
+              },
+              "block_order": [
+                "heading_UC36Fx",
+                "heading_JRL7kA",
+                "spacer_NC3mki",
+                "text_8WBXHr",
+                "spacer_gEVMPb",
+                "group_h7Vr8E",
+                "spacer_NnHTd9",
+                "group_bFwntx"
+              ]
+            },
+            "multi_column_tUewAL": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_QMdNrU": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/products-duo-DTrTagH6.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_QMdNrU"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_3RELCw",
+            "multi_column_tUewAL"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_bgNqt9"
+      ],
+      "custom_css": [
+        ".hdt-group-content.hdt-layout-flex a.hdt-block-button__custom {margin-left: 0px;}",
+        "@media screen and (max-width: 769px) {#AKytXNGVSWkk3TkJ2c__multi_column_3RELCw {order: 2; }}"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 100,
+        "item_spacing_tb": 50,
+        "item_spacing_mb": 30,
+        "full_width": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "padding_rate": 50
+      }
+    },
+    "trust_bar_wQtGKe": {
+      "type": "trust-bar",
+      "blocks": {
+        "badge_k3jbPY": {
+          "type": "badge",
+          "settings": {
+            "label": "100% Clean Ingredients",
+            "icon": "none",
+            "custom_svg": "",
+            "image": "shopify://shop_images/leaves.png"
+          }
+        },
+        "badge_4i8HAH": {
+          "type": "badge",
+          "settings": {
+            "label": "Gluten-Free Certified",
+            "icon": "none",
+            "custom_svg": "",
+            "image": "shopify://shop_images/free.png"
+          }
+        },
+        "badge_66iKbP": {
+          "type": "badge",
+          "settings": {
+            "label": "Keto-Friendly",
+            "icon": "none",
+            "custom_svg": "",
+            "image": "shopify://shop_images/food.png"
+          }
+        },
+        "badge_CgdKDA": {
+          "type": "badge",
+          "settings": {
+            "label": "High Protein Boost",
+            "icon": "none",
+            "custom_svg": "",
+            "image": "shopify://shop_images/tag.png"
+          }
+        },
+        "badge_BggMyn": {
+          "type": "badge",
+          "settings": {
+            "label": "Premium Collagen",
+            "icon": "none",
+            "custom_svg": "",
+            "image": "shopify://shop_images/premium.png"
+          }
+        }
+      },
+      "block_order": [
+        "badge_k3jbPY",
+        "badge_4i8HAH",
+        "badge_66iKbP",
+        "badge_CgdKDA",
+        "badge_BggMyn"
+      ],
+      "name": "Trust bar",
+      "settings": {
+        "alignment": "center",
+        "full_width": true,
+        "badge_size": 80,
+        "badge_gap": 60,
+        "text_size": 16,
+        "color_scheme": "scheme-1",
+        "badge_bg": "#faf7f2",
+        "badge_icon_color": "#000000",
+        "badge_text_color": "#000000",
+        "padding_top": 0,
+        "padding_bottom": 32
+      }
+    },
+    "marquee_FXkGAA": {
+      "type": "marquee",
+      "blocks": {
+        "item_FDmm6p": {
+          "type": "item",
+          "settings": {
+            "text": "<p>EXCITE THE TASTE BUDS AND FUEL THE BODY WITH ITS MOST PLENTIFUL PROTEIN</p>",
+            "icon_svg": "flash",
+            "custom_svg": "",
+            "icon_width": 18,
+            "icon_width_mb": 14
+          }
+        }
+      },
+      "block_order": [
+        "item_FDmm6p"
+      ],
+      "settings": {
+        "space_item": 100,
+        "speed": 0.2,
+        "direction": "rtl",
+        "marquee_pause_when_hover": true,
+        "text_fs": "h5",
+        "font_size_heading_lg": 50,
+        "font_size_heading_md": 30,
+        "font_size_heading": 24,
+        "font_weight_heading": 600,
+        "letter_spacing_heading": 0,
+        "text_uppercase": true,
+        "adding_border": false,
+        "border_bottom": false,
+        "icon_position_between": false,
+        "color_scheme": "scheme-3fd2c3d1-d752-42b9-a4d2-17bfc10b6555",
+        "padding_top": 31,
+        "padding_bottom": 31,
+        "padding_rate": 75
+      }
+    },
+    "custom_section_bUykEL": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_2_8x73CE": {
+          "type": "_multi_row_2",
+          "name": "Multi row 10",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_2_GpAgEY": {
+              "type": "_multi_column_2",
+              "name": "Column",
+              "settings": {
+                "column_dk": "10",
+                "column_tb": "10",
+                "column_mb": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "text_custom_keE7kT": {
+                  "type": "text_custom",
+                  "name": "t:blocks.text_custom.name",
+                  "settings": {
+                    "text": "Flavors for Days",
+                    "remove_br_mobile": false,
+                    "html_tag": "h2",
+                    "font_family": "hdt-font-2",
+                    "color_text": "#232323",
+                    "font_size": 55,
+                    "line_height": 24,
+                    "font_weight": 400,
+                    "letter_spacing": 0,
+                    "enable_italic": false,
+                    "enable_text_shadow": false,
+                    "margin_bottom": 20,
+                    "hide_on_mobile": false,
+                    "font_size_mobile": 28,
+                    "line_height_mobile": 0,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                },
+                "text_custom_3zVxHb": {
+                  "type": "text_custom",
+                  "name": "t:blocks.text_custom.name",
+                  "settings": {
+                    "text": "Bold, savory flavors that make getting your daily collagen a delicious experience",
+                    "remove_br_mobile": false,
+                    "html_tag": "h2",
+                    "font_family": "",
+                    "color_text": "#232323",
+                    "font_size": 18,
+                    "line_height": 24,
+                    "font_weight": 400,
+                    "letter_spacing": 0,
+                    "enable_italic": false,
+                    "enable_text_shadow": false,
+                    "margin_bottom": 0,
+                    "hide_on_mobile": false,
+                    "font_size_mobile": 14,
+                    "line_height_mobile": 0,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_custom_keE7kT",
+                "text_custom_3zVxHb"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_2_GpAgEY"
+          ]
+        },
+        "multi_row_FCcXqE": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_GLMC6a": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "12",
+                "column_mb": "12",
+                "spacing_h_dk": 40,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "#ffffff",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_qxzbLi": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/3.png",
+                    "url": "/products/gobedo-collagen-protein-chips?variant=48363868389599",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_LhPfDp": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "heading_jgxNmH": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p><a href=\"/products/gobedo-collagen-protein-chips?variant=48363868389599\" title=\"/products/gobedo-collagen-protein-chips?variant=48363868389599\">Sweet Chilli pepper</a></p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h4",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_RXHYbe": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 10,
+                    "space_md": 10,
+                    "space": 10
+                  },
+                  "blocks": {}
+                },
+                "text_BF8Ray": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>A mild, sweet heat with a balanced chili kick and subtle peppery notes</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_cTUKCc": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "button_custom_JWXG7f": {
+                  "type": "button_custom",
+                  "name": "t:blocks.button_custom.name",
+                  "settings": {
+                    "text": "Buy Now - $31.95",
+                    "link": "shopify://products/gobedo-collagen-protein-chips",
+                    "target": "_self",
+                    "font_family": "",
+                    "icon_width": 0,
+                    "button_style": "default",
+                    "button_effect": "sweep-to-right",
+                    "primary_color": "#94559d",
+                    "secondary_color": "#ffffff",
+                    "primary_color_hover": "#232323",
+                    "secondary_color_hover": "#ffffff",
+                    "font_size": 22,
+                    "font_weight": 700,
+                    "letter_spacing": 0,
+                    "min_height": 60,
+                    "border_radius": 8,
+                    "padding_left_right": 70,
+                    "margin_bottom": 0,
+                    "hide_on_mobile": false,
+                    "icon_width_mobile": 0,
+                    "font_size_mobile": 18,
+                    "min_height_mobile": 50,
+                    "padding_left_right_mobile": 70,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_qxzbLi",
+                "spacer_LhPfDp",
+                "heading_jgxNmH",
+                "spacer_RXHYbe",
+                "text_BF8Ray",
+                "spacer_cTUKCc",
+                "button_custom_JWXG7f"
+              ]
+            },
+            "multi_column_wPgqHq": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "12",
+                "column_mb": "12",
+                "spacing_h_dk": 50,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "#ffffff",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_rpMJRz": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/2_28b84d64-e1d4-4e4f-b258-0db34338ee5e.png",
+                    "url": "/products/gobedo-collagen-protein-chips?variant=48363868422367",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_BxyCrn": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "heading_m8TJne": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p><a href=\"/products/gobedo-collagen-protein-chips?variant=48363868422367\" title=\"/products/gobedo-collagen-protein-chips?variant=48363868422367\">Tomato Basil</a></p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h4",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_KJ87VV": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 10,
+                    "space_md": 10,
+                    "space": 10
+                  },
+                  "blocks": {}
+                },
+                "text_rT7dRE": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Classic tomato richness paired with fresh, aromatic basil for a smooth, savory flavor.</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_YPN3AM": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "button_custom_wAidBj": {
+                  "type": "button_custom",
+                  "name": "t:blocks.button_custom.name",
+                  "settings": {
+                    "text": "Buy Now - $31.95",
+                    "link": "https://gobedoworld.com/products/gobedo-collagen-protein-chips?variant=48363868422367",
+                    "target": "_self",
+                    "font_family": "",
+                    "icon_width": 0,
+                    "button_style": "default",
+                    "button_effect": "sweep-to-right",
+                    "primary_color": "#d53a3d",
+                    "secondary_color": "#ffffff",
+                    "primary_color_hover": "#232323",
+                    "secondary_color_hover": "#ffffff",
+                    "font_size": 22,
+                    "font_weight": 700,
+                    "letter_spacing": 0,
+                    "min_height": 60,
+                    "border_radius": 8,
+                    "padding_left_right": 70,
+                    "margin_bottom": 0,
+                    "hide_on_mobile": false,
+                    "icon_width_mobile": 0,
+                    "font_size_mobile": 18,
+                    "min_height_mobile": 50,
+                    "padding_left_right_mobile": 70,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_rpMJRz",
+                "spacer_BxyCrn",
+                "heading_m8TJne",
+                "spacer_KJ87VV",
+                "text_rT7dRE",
+                "spacer_YPN3AM",
+                "button_custom_wAidBj"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_GLMC6a",
+            "multi_column_wPgqHq"
+          ]
+        },
+        "multi_row_fMGhxA": {
+          "type": "_multi_row",
+          "name": "Multi row 12",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "multi_row_2_8x73CE",
+        "multi_row_FCcXqE",
+        "multi_row_fMGhxA"
+      ],
+      "custom_css": [
+        ".hdt-grid-system {max-width: 1100px; margin: 0 auto; margin-bottom: 36px;}",
+        ".hdt-column {padding: 10px;}",
+        ".hdt-column_inner {border-radius: 20px; box-shadow: 0px 0px 8px black; overflow: hidden; padding: 20px;}",
+        "#AZjRUejVJNGxxT1Nsd__multi_column_2_GpAgEY .hdt-column_inner {background: #94559d;}"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 100,
+        "item_spacing_tb": 50,
+        "item_spacing_mb": 30,
+        "full_width": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 46,
+        "padding_bottom": 66,
+        "padding_rate": 50
+      }
+    },
+    "custom_section_PWWJpi": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_2_9BgRi6": {
+          "type": "_multi_row_2",
+          "name": "Multi row 10",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_2_qY3TAd": {
+              "type": "_multi_column_2",
+              "name": "Column",
+              "settings": {
+                "column_dk": "10",
+                "column_tb": "5",
+                "column_mb": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "heading_dqDK9K": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>What is Collagen?</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h2",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "heading_dqDK9K"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_2_qY3TAd"
+          ]
+        },
+        "multi_row_jQPwVW": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_Gmndae": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_D8JwJK": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_033703.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_4pTTWh": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "text_xKNtJN": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>The most plentiful protein in the body</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "xl",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_D8JwJK",
+                "spacer_4pTTWh",
+                "text_xKNtJN"
+              ]
+            },
+            "multi_column_d7Mzzz": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_dezr3X": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/2149152752.jpg",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_3YTC7L": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "text_ptb7Mb": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>By age 25, your body’s collagen production slows down</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "xl",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_dezr3X",
+                "spacer_3YTC7L",
+                "text_ptb7Mb"
+              ]
+            },
+            "multi_column_bYzjB3": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_AYxG4q": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_033712.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_X8jFgF": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "text_YDcm8R": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>By age 30 this slow down becomes visible in your skin, hair and nails</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "xl",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_AYxG4q",
+                "spacer_X8jFgF",
+                "text_YDcm8R"
+              ]
+            },
+            "multi_column_4iPX3E": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_TcMHfA": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/2148784636.jpg",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_zxp7kJ": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "text_hRq9Ki": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>Internally, your body starts to experience aches and pains</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "xl",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_TcMHfA",
+                "spacer_zxp7kJ",
+                "text_hRq9Ki"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_Gmndae",
+            "multi_column_d7Mzzz",
+            "multi_column_bYzjB3",
+            "multi_column_4iPX3E"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_2_9BgRi6",
+        "multi_row_jQPwVW"
+      ],
+      "custom_css": [
+        "a.hdt-eff-none.hdt-eff-img-none.hdt-eff.hdt-oh.hdt-relative {padding: 10px;}",
+        ".hdt-object-pos-mb.hdt-obj-eff {border-radius: 8px; aspect-ratio: 1; object-fit: cover; box-shadow: 0px 0px 8px #ffffff;}"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 30,
+        "item_spacing_tb": 15,
+        "item_spacing_mb": 15,
+        "full_width": false,
+        "color_scheme": "scheme-3fd2c3d1-d752-42b9-a4d2-17bfc10b6555",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "custom_section_iftwhz": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_2_gEQnGm": {
+          "type": "_multi_row_2",
+          "name": "Multi row 10",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_2_6GzAEe": {
+              "type": "_multi_column_2",
+              "name": "Column",
+              "settings": {
+                "column_dk": "10",
+                "column_tb": "5",
+                "column_mb": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "heading_kMteij": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>Collagen benefits</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h2",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "heading_kMteij"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_2_6GzAEe"
+          ]
+        },
+        "multi_row_abfMgJ": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_A44Gmc": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_r6LEyP": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_035236.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_bYhnTc": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "heading_U9mUM6": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>SKIN</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h6",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 18,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "text_UjhE8n": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>Been proven in various studies to help combat ageing and improve skin and hair properties.</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_r6LEyP",
+                "spacer_bYhnTc",
+                "heading_U9mUM6",
+                "text_UjhE8n"
+              ]
+            },
+            "multi_column_nr7FMm": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_wti9V8": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_035256.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_rFKK9C": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "heading_WCFzwF": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>HAIR</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h6",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 18,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "text_qTMb9B": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>Collagen promotes hair follicle growth through amino acids and proteins. Collagen can even prevent age-related hair loss.</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_wti9V8",
+                "spacer_rFKK9C",
+                "heading_WCFzwF",
+                "text_qTMb9B"
+              ]
+            },
+            "multi_column_ADh3kJ": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_hbedBK": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_035246.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_GGCa7q": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "heading_PKf7gm": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>NAILS</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h6",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 18,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "text_6rTYpk": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>Studies have shown that collagen supplements significantly improve nail growth after 3 months of treatment whilst decreasing nail peeling end nail edge irregularity.</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_hbedBK",
+                "spacer_GGCa7q",
+                "heading_PKf7gm",
+                "text_6rTYpk"
+              ]
+            },
+            "multi_column_MhpBGz": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "3",
+                "column_tb": "6",
+                "column_mb": "6",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "start-center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_VUttyj": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_035305.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                },
+                "spacer_fcFfLx": {
+                  "type": "spacer",
+                  "name": "t:blocks.spacer.name",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 20,
+                    "space_md": 20,
+                    "space": 20
+                  },
+                  "blocks": {}
+                },
+                "heading_T4Mt7n": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>JOINTS</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h6",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 18,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "text_cGajVQ": {
+                  "type": "text",
+                  "name": "t:blocks.text.name",
+                  "settings": {
+                    "text": "<p>Collagen is crucial for mobile joints, stable bones, healthy muscles, and strong ligaments and tendons.</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "base",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_VUttyj",
+                "spacer_fcFfLx",
+                "heading_T4Mt7n",
+                "text_cGajVQ"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_A44Gmc",
+            "multi_column_nr7FMm",
+            "multi_column_ADh3kJ",
+            "multi_column_MhpBGz"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_2_gEQnGm",
+        "multi_row_abfMgJ"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "a.hdt-eff-none.hdt-eff-img-none.hdt-eff.hdt-oh.hdt-relative {padding: 10px;}",
+        ".hdt-object-pos-mb.hdt-obj-eff {border-radius: 8px; aspect-ratio: 1; object-fit: cover; box-shadow: 0px 0px 8px #000000;}"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 30,
+        "item_spacing_tb": 15,
+        "item_spacing_mb": 15,
+        "full_width": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "newsletter_with_image_PifeNk": {
+      "type": "newsletter-with-image",
+      "blocks": {
+        "heading_3jygkH": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><strong>SKIN</strong></p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "heading_size": "h2",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_heading_lg": 50,
+            "font_size_heading_md": 30,
+            "font_size_heading": 24,
+            "font_weight_heading": 600,
+            "letter_spacing_heading": 0
+          },
+          "blocks": {}
+        },
+        "spacer_Rz9RLd": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_UHLN6U": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Been proven in various studies to help combat ageing and improve skin and hair properties.<br/><br/></p>",
+            "icon_source": "",
+            "icon": "car",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "text_size": "xl",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 16,
+            "font_size_text_md": 14,
+            "font_size_text": 14,
+            "font_weight_text": 400,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_ipkGtJ": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "spacer_9APyAp": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_3jygkH",
+        "spacer_Rz9RLd",
+        "text_UHLN6U",
+        "spacer_ipkGtJ",
+        "spacer_9APyAp"
+      ],
+      "custom_css": [],
+      "name": "Newsletter with image",
+      "settings": {
+        "img_position": "last",
+        "content_align": "center",
+        "image_bg1": "shopify://shop_images/Screenshot_2026-01-10_035236.png",
+        "image_ratio": "adapt_image",
+        "section_fullwidth": false,
+        "color_scheme": "scheme-3",
+        "padding_top": 100,
+        "padding_bottom": 50,
+        "padding_rate": 75
+      }
+    },
+    "newsletter_with_image_JpLnzQ": {
+      "type": "newsletter-with-image",
+      "blocks": {
+        "heading_yRCghr": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><strong>HAIR</strong></p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "heading_size": "h2",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_heading_lg": 50,
+            "font_size_heading_md": 30,
+            "font_size_heading": 24,
+            "font_weight_heading": 600,
+            "letter_spacing_heading": 0
+          },
+          "blocks": {}
+        },
+        "spacer_7YhmV3": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_YqcTnm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Collagen promotes hair follicle growth through amino acids and proteins. Collagen can even prevent age-related hair loss.<br/></p>",
+            "icon_source": "",
+            "icon": "car",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "text_size": "xl",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 16,
+            "font_size_text_md": 14,
+            "font_size_text": 14,
+            "font_weight_text": 400,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_XqzzcU": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "spacer_jHt44D": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_yRCghr",
+        "spacer_7YhmV3",
+        "text_YqcTnm",
+        "spacer_XqzzcU",
+        "spacer_jHt44D"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.hdt-row-grid {display: grid; grid-template-columns: 1fr; } .hdt-content-newsletter-img {grid-row: 1; } .hdt-media {grid-row: 2; }}"
+      ],
+      "name": "Newsletter with image",
+      "settings": {
+        "img_position": "first",
+        "content_align": "center",
+        "image_bg1": "shopify://shop_images/Screenshot_2026-01-10_035256.png",
+        "image_ratio": "adapt_image",
+        "section_fullwidth": false,
+        "color_scheme": "scheme-3",
+        "padding_top": 4,
+        "padding_bottom": 30,
+        "padding_rate": 75
+      }
+    },
+    "newsletter_with_image_rnWkhf": {
+      "type": "newsletter-with-image",
+      "blocks": {
+        "heading_fdLUwy": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><strong>NAILS</strong></p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "heading_size": "h2",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_heading_lg": 50,
+            "font_size_heading_md": 30,
+            "font_size_heading": 24,
+            "font_weight_heading": 600,
+            "letter_spacing_heading": 0
+          },
+          "blocks": {}
+        },
+        "spacer_9kPtNk": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_RMziKW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Studies have shown that collagen supplements significantly improve nail growth after 3 months of treatment whilst decreasing nail peeling end nail edge irregularity.<br/><br/></p>",
+            "icon_source": "",
+            "icon": "car",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "text_size": "xl",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 16,
+            "font_size_text_md": 14,
+            "font_size_text": 14,
+            "font_weight_text": 400,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_eJRm4k": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "spacer_bfApmW": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_fdLUwy",
+        "spacer_9kPtNk",
+        "text_RMziKW",
+        "spacer_eJRm4k",
+        "spacer_bfApmW"
+      ],
+      "name": "Newsletter with image",
+      "settings": {
+        "img_position": "last",
+        "content_align": "center",
+        "image_bg1": "shopify://shop_images/Screenshot_2026-01-10_035246.png",
+        "image_ratio": "adapt_image",
+        "section_fullwidth": false,
+        "color_scheme": "scheme-3",
+        "padding_top": 4,
+        "padding_bottom": 30,
+        "padding_rate": 75
+      }
+    },
+    "newsletter_with_image_hpBTfV": {
+      "type": "newsletter-with-image",
+      "blocks": {
+        "heading_NeezVy": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><strong>JOINTS</strong></p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "line_height": "",
+            "heading_size": "h2",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_heading_lg": 50,
+            "font_size_heading_md": 30,
+            "font_size_heading": 24,
+            "font_weight_heading": 600,
+            "letter_spacing_heading": 0
+          },
+          "blocks": {}
+        },
+        "spacer_iWxNYR": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "text_Mmk7ft": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Collagen is crucial for mobile joints, stable bones, healthy muscles, and strong ligaments and tendons.<br/><br/></p>",
+            "icon_source": "",
+            "icon": "car",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "text_size": "xl",
+            "font_weight": "",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 16,
+            "font_size_text_md": 14,
+            "font_size_text": 14,
+            "font_weight_text": 400,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_A68AKk": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "spacer_JrjcpC": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_NeezVy",
+        "spacer_iWxNYR",
+        "text_Mmk7ft",
+        "spacer_A68AKk",
+        "spacer_JrjcpC"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.hdt-row-grid {display: grid; grid-template-columns: 1fr; } .hdt-content-newsletter-img {grid-row: 1; } .hdt-media {grid-row: 2; }}"
+      ],
+      "name": "Newsletter with image",
+      "settings": {
+        "img_position": "first",
+        "content_align": "center",
+        "image_bg1": "shopify://shop_images/Screenshot_2026-01-10_035305.png",
+        "image_ratio": "adapt_image",
+        "section_fullwidth": false,
+        "color_scheme": "scheme-3",
+        "padding_top": 4,
+        "padding_bottom": 30,
+        "padding_rate": 75
+      }
+    },
+    "custom_section_kLcVy3": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_WBhnHC": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_VKhndd": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 30,
+                "spacing_v_dk": 30,
+                "spacing_h_tb": 30,
+                "spacing_v_tb": 30,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 30,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "left",
+                "alignment_mb": "left",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "heading_k7N8nJ": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>The World's First Collagen Chip</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h2",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_jQMFCf": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 10,
+                    "space_md": 10,
+                    "space": 10
+                  },
+                  "blocks": {}
+                },
+                "text_pHGPL8": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Excite the taste buds and fuel the body with its most plentiful protein</p>",
+                    "icon_source": "",
+                    "icon": "car",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "text_size": "xl",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_text_lg": 16,
+                    "font_size_text_md": 14,
+                    "font_size_text": 14,
+                    "font_weight_text": 400,
+                    "letter_spacing_text": 0
+                  },
+                  "blocks": {}
+                },
+                "spacer_hMn8DQ": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 40,
+                    "space_md": 40,
+                    "space": 40
+                  },
+                  "blocks": {}
+                },
+                "group_rYDy9G": {
+                  "type": "group",
+                  "name": "Group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "colors_by_block": false,
+                    "color_scheme": "",
+                    "group_rounded": "",
+                    "padding_top": 0,
+                    "padding_bottom": 0,
+                    "padding_left": 0,
+                    "padding_right": 0,
+                    "padding_rate_mobile": 0
+                  },
+                  "blocks": {
+                    "group_JpapKw": {
+                      "type": "group",
+                      "name": "Group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": false,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 0,
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100,
+                        "colors_by_block": false,
+                        "color_scheme": "",
+                        "group_rounded": "",
+                        "padding_top": 0,
+                        "padding_bottom": 0,
+                        "padding_left": 0,
+                        "padding_right": 0,
+                        "padding_rate_mobile": 0
+                      },
+                      "blocks": {
+                        "heading_wKmnhf": {
+                          "type": "heading",
+                          "name": "t:blocks.heading.name",
+                          "settings": {
+                            "heading": "<p>01</p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "line_height": "",
+                            "heading_size": "h3",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_heading_lg": 50,
+                            "font_size_heading_md": 30,
+                            "font_size_heading": 24,
+                            "font_weight_heading": 600,
+                            "letter_spacing_heading": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "heading_wKmnhf"
+                      ]
+                    },
+                    "group_wz47Ct": {
+                      "type": "group",
+                      "name": "Group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": false,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 0,
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100,
+                        "colors_by_block": false,
+                        "color_scheme": "",
+                        "group_rounded": "",
+                        "padding_top": 0,
+                        "padding_bottom": 0,
+                        "padding_left": 0,
+                        "padding_right": 0,
+                        "padding_rate_mobile": 0
+                      },
+                      "blocks": {
+                        "heading_mXNYQ4": {
+                          "type": "heading",
+                          "name": "t:blocks.heading.name",
+                          "settings": {
+                            "heading": "<p>Premium Collagen</p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "line_height": "",
+                            "heading_size": "h4",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_heading_lg": 50,
+                            "font_size_heading_md": 30,
+                            "font_size_heading": 24,
+                            "font_weight_heading": 600,
+                            "letter_spacing_heading": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_rC7p93": {
+                          "type": "text",
+                          "name": "t:blocks.text.name",
+                          "settings": {
+                            "text": "<p>We start with high-quality bovine collagen peptides and gelatine</p>",
+                            "icon_source": "",
+                            "icon": "car",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "text_size": "base",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text_md": 14,
+                            "font_size_text": 14,
+                            "font_weight_text": 400,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "heading_mXNYQ4",
+                        "text_rC7p93"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_JpapKw",
+                    "group_wz47Ct"
+                  ]
+                },
+                "spacer_HBUwNG": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 40,
+                    "space_md": 40,
+                    "space": 40
+                  },
+                  "blocks": {}
+                },
+                "group_Mheaff": {
+                  "type": "group",
+                  "name": "Group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "colors_by_block": false,
+                    "color_scheme": "",
+                    "group_rounded": "",
+                    "padding_top": 0,
+                    "padding_bottom": 0,
+                    "padding_left": 0,
+                    "padding_right": 0,
+                    "padding_rate_mobile": 0
+                  },
+                  "blocks": {
+                    "group_gByVp7": {
+                      "type": "group",
+                      "name": "Group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": false,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 0,
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100,
+                        "colors_by_block": false,
+                        "color_scheme": "",
+                        "group_rounded": "",
+                        "padding_top": 0,
+                        "padding_bottom": 0,
+                        "padding_left": 0,
+                        "padding_right": 0,
+                        "padding_rate_mobile": 0
+                      },
+                      "blocks": {
+                        "heading_fCYMjQ": {
+                          "type": "heading",
+                          "name": "t:blocks.heading.name",
+                          "settings": {
+                            "heading": "<p>02</p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "line_height": "",
+                            "heading_size": "h3",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_heading_lg": 50,
+                            "font_size_heading_md": 30,
+                            "font_size_heading": 24,
+                            "font_weight_heading": 600,
+                            "letter_spacing_heading": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "heading_fCYMjQ"
+                      ]
+                    },
+                    "group_c7mwJ3": {
+                      "type": "group",
+                      "name": "Group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": false,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 0,
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100,
+                        "colors_by_block": false,
+                        "color_scheme": "",
+                        "group_rounded": "",
+                        "padding_top": 0,
+                        "padding_bottom": 0,
+                        "padding_left": 0,
+                        "padding_right": 0,
+                        "padding_rate_mobile": 0
+                      },
+                      "blocks": {
+                        "heading_LnP7aP": {
+                          "type": "heading",
+                          "name": "t:blocks.heading.name",
+                          "settings": {
+                            "heading": "<p>Unique Drying Method</p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "line_height": "",
+                            "heading_size": "h4",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_heading_lg": 50,
+                            "font_size_heading_md": 30,
+                            "font_size_heading": 24,
+                            "font_weight_heading": 600,
+                            "letter_spacing_heading": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_z4fAXQ": {
+                          "type": "text",
+                          "name": "t:blocks.text.name",
+                          "settings": {
+                            "text": "<p>Our proprietary process creates the perfect crispy texture</p>",
+                            "icon_source": "",
+                            "icon": "car",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "text_size": "base",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text_md": 14,
+                            "font_size_text": 14,
+                            "font_weight_text": 400,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "heading_LnP7aP",
+                        "text_z4fAXQ"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_gByVp7",
+                    "group_c7mwJ3"
+                  ]
+                },
+                "spacer_WUXVQa": {
+                  "type": "spacer",
+                  "settings": {
+                    "direction": false,
+                    "space_lg": 40,
+                    "space_md": 40,
+                    "space": 40
+                  },
+                  "blocks": {}
+                },
+                "group_PrjLeF": {
+                  "type": "group",
+                  "name": "Group",
+                  "settings": {
+                    "content_direction": "row",
+                    "vertical_on_mobile": false,
+                    "horizontal_alignment": "flex-start",
+                    "vertical_alignment": "flex-start",
+                    "horizontal_alignment_flex_direction_column": "flex-start",
+                    "vertical_alignment_flex_direction_column": "center",
+                    "gap": 10,
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "colors_by_block": false,
+                    "color_scheme": "",
+                    "group_rounded": "",
+                    "padding_top": 0,
+                    "padding_bottom": 0,
+                    "padding_left": 0,
+                    "padding_right": 0,
+                    "padding_rate_mobile": 0
+                  },
+                  "blocks": {
+                    "group_xbPFXr": {
+                      "type": "group",
+                      "name": "Group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": false,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 0,
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100,
+                        "colors_by_block": false,
+                        "color_scheme": "",
+                        "group_rounded": "",
+                        "padding_top": 0,
+                        "padding_bottom": 0,
+                        "padding_left": 0,
+                        "padding_right": 0,
+                        "padding_rate_mobile": 0
+                      },
+                      "blocks": {
+                        "heading_hQPyfc": {
+                          "type": "heading",
+                          "name": "t:blocks.heading.name",
+                          "settings": {
+                            "heading": "<p>03</p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "line_height": "",
+                            "heading_size": "h3",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_heading_lg": 50,
+                            "font_size_heading_md": 30,
+                            "font_size_heading": 24,
+                            "font_weight_heading": 600,
+                            "letter_spacing_heading": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "heading_hQPyfc"
+                      ]
+                    },
+                    "group_C68bGX": {
+                      "type": "group",
+                      "name": "Group",
+                      "settings": {
+                        "content_direction": "column",
+                        "vertical_on_mobile": false,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 0,
+                        "width": "fit-content",
+                        "custom_width": 100,
+                        "width_mobile": "fit-content",
+                        "custom_width_mobile": 100,
+                        "colors_by_block": false,
+                        "color_scheme": "",
+                        "group_rounded": "",
+                        "padding_top": 0,
+                        "padding_bottom": 0,
+                        "padding_left": 0,
+                        "padding_right": 0,
+                        "padding_rate_mobile": 0
+                      },
+                      "blocks": {
+                        "heading_3Ttej6": {
+                          "type": "heading",
+                          "name": "t:blocks.heading.name",
+                          "settings": {
+                            "heading": "<p>Bold Flavors</p>",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "line_height": "",
+                            "heading_size": "h4",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_heading_lg": 50,
+                            "font_size_heading_md": 30,
+                            "font_size_heading": 24,
+                            "font_weight_heading": 600,
+                            "letter_spacing_heading": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_6Kgy7t": {
+                          "type": "text",
+                          "name": "t:blocks.text.name",
+                          "settings": {
+                            "text": "<p>Natural seasonings create an irresistibly delicious snack</p>",
+                            "icon_source": "",
+                            "icon": "car",
+                            "hidden_br_mobile": false,
+                            "hidden_on_mobile": false,
+                            "text_size": "base",
+                            "font_weight": "",
+                            "text_color": "hdt-s-text",
+                            "font_size_text_lg": 16,
+                            "font_size_text_md": 14,
+                            "font_size_text": 14,
+                            "font_weight_text": 400,
+                            "letter_spacing_text": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "heading_3Ttej6",
+                        "text_6Kgy7t"
+                      ]
+                    }
+                  },
+                  "block_order": [
+                    "group_xbPFXr",
+                    "group_C68bGX"
+                  ]
+                }
+              },
+              "block_order": [
+                "heading_k7N8nJ",
+                "spacer_jQMFCf",
+                "text_pHGPL8",
+                "spacer_hMn8DQ",
+                "group_rYDy9G",
+                "spacer_HBUwNG",
+                "group_Mheaff",
+                "spacer_WUXVQa",
+                "group_PrjLeF"
+              ]
+            },
+            "multi_column_YLwPic": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "start-center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_bEUbBh": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/how-it-works-product-CqdrMeIL.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_bEUbBh"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_VKhndd",
+            "multi_column_YLwPic"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_WBhnHC"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 0,
+        "item_spacing_tb": 0,
+        "item_spacing_mb": 0,
+        "full_width": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "padding_rate": 50
+      }
+    },
+    "custom_section_EebLtY": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_2_3CLGHD": {
+          "type": "_multi_row_2",
+          "name": "Multi row 10",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_2_aNx4Qi": {
+              "type": "_multi_column_2",
+              "name": "Column",
+              "settings": {
+                "column_dk": "10",
+                "column_tb": "10",
+                "column_mb": "10",
+                "spacing_h_dk": 30,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 30,
+                "spacing_h_mb": 15,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "heading_xjbtxc": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p>We’re not the same as a regular <strong>Collagen</strong> protein snack</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h3",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 50,
+                    "font_size_heading_md": 30,
+                    "font_size_heading": 24,
+                    "font_weight_heading": 600,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "heading_xjbtxc"
+              ]
+            },
+            "multi_column_2_z9YKYP": {
+              "type": "_multi_column_2",
+              "name": "Column",
+              "disabled": true,
+              "settings": {
+                "column_dk": "10",
+                "column_tb": "10",
+                "column_mb": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "#ffffff",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_beWT9Q": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/eafd6073-066a-4b67-a280-44225e24ae5d.__CR0_0_970_600_PT0_SX970_V1.jpg",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_beWT9Q"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_2_aNx4Qi",
+            "multi_column_2_z9YKYP"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_2_3CLGHD"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hdt-grid-system {max-width: 1100px; margin: 0 auto;}",
+        ".hdt-column {padding: 10px;}",
+        ".hdt-column_inner {border-radius: 20px; box-shadow: 0px 0px 8px black; overflow: hidden; padding: 20px;}",
+        "#AdmNBd3ZTZ3Uwa21ad__multi_column_2_aNx4Qi .hdt-column_inner {background: #94559d;}"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 0,
+        "item_spacing_tb": 0,
+        "item_spacing_mb": 0,
+        "full_width": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_rate": 50
+      }
+    },
+    "c_section_yqKN78": {
+      "type": "c-section",
+      "disabled": true,
+      "name": "custom Campare Table",
+      "settings": {
+        "section_fullwidth": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 52,
+        "padding_rate": 75
+      }
+    },
+    "ucg_creator_P8P96J": {
+      "type": "UCG-creator",
+      "blocks": {
+        "slide_FE8NXm": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video-246.mp4",
+            "brand": ""
+          }
+        },
+        "slide_TTJxjd": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video-741.mp4",
+            "brand": ""
+          }
+        },
+        "slide_AgKjLk": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video-200.mp4",
+            "brand": ""
+          }
+        },
+        "slide_RhnUQc": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video-187.mp4",
+            "brand": ""
+          }
+        },
+        "slide_6khjFV": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video-825.mp4",
+            "brand": ""
+          }
+        },
+        "slide_NWnTtb": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video-114.mp4",
+            "brand": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_FE8NXm",
+        "slide_TTJxjd",
+        "slide_AgKjLk",
+        "slide_RhnUQc",
+        "slide_6khjFV",
+        "slide_NWnTtb"
+      ],
+      "name": "UCG Creater",
+      "settings": {
+        "title": "Get Inspired by Gobedo",
+        "subheading": "",
+        "btn_text": "",
+        "btn_link": ""
+      }
+    },
+    "testimonials_8JzFUn": {
+      "type": "testimonials",
+      "blocks": {
+        "quote_Lmqebx": {
+          "type": "_quote",
+          "settings": {
+            "heading": "Taste great and easy protein intake!",
+            "content": "<p>I love these protein chips. I used to buy another brand at the grocery store but saw these and decided to give them a shot. They taste so good and I like the texture better. You’ve gained a new customer!</p>",
+            "author": "Mike",
+            "pos": "",
+            "enable_verify": false,
+            "product": "",
+            "rating": 5
+          },
+          "blocks": {}
+        },
+        "quote_4bfrN6": {
+          "type": "_quote",
+          "settings": {
+            "heading": "Delicious & Convenient Collagen Boost",
+            "content": "<p>Tasty and easy way to get collagen in! I hate dealing with pills and powders, so this is a great alternative to keep up with my protein intake without the hassle. Highly recommend!</p>",
+            "author": "Eren",
+            "pos": "",
+            "enable_verify": false,
+            "product": "",
+            "rating": 5
+          },
+          "blocks": {}
+        },
+        "quote_imhPfM": {
+          "type": "_quote",
+          "settings": {
+            "heading": "Tasty, convenient collagen boost",
+            "content": "<p>GoBeDo is a delicious form of collagen as both a healthy crunchy snack or salad topper. Excited to replace one of many supplement powders from my routine with these protein chips.</p>",
+            "author": "Abe M",
+            "pos": "",
+            "enable_verify": false,
+            "product": "",
+            "rating": 5
+          },
+          "blocks": {}
+        },
+        "quote_kqJ3wA": {
+          "type": "_quote",
+          "settings": {
+            "heading": "Very flavorful and tasty",
+            "content": "<p>These chips were super tasty and a huge hit in our house. Both flavors were delicious. The texture and consistency is across between Cheez-Its and Sun chips. Crunchy yet easy to eat. My teens had no idea there was anything special about them and thought they were just a new brand of regular chips.</p>",
+            "author": "National Park Traveler",
+            "pos": "",
+            "enable_verify": false,
+            "product": "",
+            "rating": 5
+          },
+          "blocks": {}
+        },
+        "testimonials": {
+          "type": "section-heading",
+          "static": true,
+          "settings": {
+            "alignment": "center",
+            "row_gap": 15,
+            "margin_bottom": 55
+          },
+          "blocks": {
+            "heading_bCPcDE": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>Real People, Real Results</p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "line_height": "",
+                "heading_size": "h2",
+                "font_weight": "",
+                "text_color": "hdt-text-body-tertiary",
+                "font_size_heading_lg": 42,
+                "font_size_heading_md": 30,
+                "font_size_heading": 32,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "text_zgwKFG": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Hear what they say about delicious collagen protein chips<br/><br/></p>",
+                "icon_source": "",
+                "icon": "car",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "xl",
+                "font_weight": "medium",
+                "text_color": "hdt-text-secondary",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_bCPcDE",
+            "text_zgwKFG"
+          ]
+        }
+      },
+      "block_order": [
+        "quote_Lmqebx",
+        "quote_4bfrN6",
+        "quote_imhPfM",
+        "quote_kqJ3wA"
+      ],
+      "custom_css": [
+        "p.hdt-testimonial-name.hdt-text-base.hdt-font-bold.hdt-s-text {font-size: 22px;}"
+      ],
+      "settings": {
+        "content_align": "center",
+        "testimonial_des": "2",
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "navUI": true,
+        "nav_pos": "middle_out",
+        "nav_des": "default",
+        "dotUI": true,
+        "dis_dot": 61,
+        "color_scheme": "scheme-3",
+        "pr_rating": "#ff7b54",
+        "section_fullwidth": false,
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_rate": 75
+      }
+    },
+    "custom_section_xgJqwY": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_FjyYJW": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_q8ihap": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "12",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 30,
+                "spacing_v_dk": 30,
+                "spacing_h_tb": 30,
+                "spacing_v_tb": 30,
+                "spacing_h_mb": 15,
+                "spacing_v_mb": 15,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "button_custom_hmUX4H": {
+                  "type": "button_custom",
+                  "name": "t:blocks.button_custom.name",
+                  "settings": {
+                    "text": "SHOP NOW",
+                    "link": "/products/Build-Your-Box",
+                    "target": "_self",
+                    "font_family": "",
+                    "icon_width": 0,
+                    "button_style": "default",
+                    "button_effect": "sweep-to-right",
+                    "primary_color": "#94559d",
+                    "secondary_color": "#ffffff",
+                    "primary_color_hover": "#6e3a75",
+                    "secondary_color_hover": "#ffffff",
+                    "font_size": 22,
+                    "font_weight": 700,
+                    "letter_spacing": 0,
+                    "min_height": 60,
+                    "border_radius": 8,
+                    "padding_left_right": 70,
+                    "margin_bottom": 0,
+                    "hide_on_mobile": false,
+                    "icon_width_mobile": 0,
+                    "font_size_mobile": 18,
+                    "min_height_mobile": 50,
+                    "padding_left_right_mobile": 70,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "button_custom_hmUX4H"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_q8ihap"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_FjyYJW"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 30,
+        "item_spacing_tb": 15,
+        "item_spacing_mb": 15,
+        "full_width": true,
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_rate": 50
+      }
+    },
+    "custom_section_8AXnGR": {
+      "type": "custom-section",
+      "blocks": {
+        "multi_row_ggrk8m": {
+          "type": "_multi_row",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_R484tP": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 0,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "image_hGwPzm": {
+                  "type": "_image",
+                  "name": "Image",
+                  "settings": {
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_001634.png",
+                    "url": "",
+                    "img_effect": "none",
+                    "b_effect": "none"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_hGwPzm"
+              ]
+            },
+            "multi_column_Hm8LpV": {
+              "type": "_multi_column",
+              "settings": {
+                "column_dk": "6",
+                "column_tb": "6",
+                "column_mb": "12",
+                "spacing_h_dk": 30,
+                "spacing_v_dk": 30,
+                "spacing_h_tb": 30,
+                "spacing_v_tb": 30,
+                "spacing_h_mb": 15,
+                "spacing_v_mb": 15,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "rgba(0,0,0,0)",
+                "rounded": "none"
+              },
+              "blocks": {
+                "text_custom_BDMJBX": {
+                  "type": "text_custom",
+                  "name": "t:blocks.text_custom.name",
+                  "settings": {
+                    "text": "BRING",
+                    "remove_br_mobile": false,
+                    "html_tag": "div",
+                    "font_family": "",
+                    "color_text": "#fffcd9",
+                    "font_size": 29,
+                    "line_height": 24,
+                    "font_weight": 700,
+                    "letter_spacing": 0,
+                    "enable_italic": false,
+                    "enable_text_shadow": false,
+                    "margin_bottom": 0,
+                    "hide_on_mobile": false,
+                    "font_size_mobile": 28,
+                    "line_height_mobile": 0,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                },
+                "heading_AHbWdw": {
+                  "type": "heading",
+                  "name": "t:blocks.heading.name",
+                  "settings": {
+                    "heading": "<p>COLLAGEN</p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h_custom",
+                    "font_weight": "",
+                    "text_color": "hdt-s-text",
+                    "font_size_heading_lg": 68,
+                    "font_size_heading_md": 48,
+                    "font_size_heading": 48,
+                    "font_weight_heading": 700,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                },
+                "text_custom_VxiD7N": {
+                  "type": "text_custom",
+                  "name": "t:blocks.text_custom.name",
+                  "settings": {
+                    "text": "TO THE PEOPLE!",
+                    "remove_br_mobile": false,
+                    "html_tag": "div",
+                    "font_family": "",
+                    "color_text": "#fffcd9",
+                    "font_size": 29,
+                    "line_height": 24,
+                    "font_weight": 700,
+                    "letter_spacing": 0,
+                    "enable_italic": false,
+                    "enable_text_shadow": false,
+                    "margin_bottom": 0,
+                    "hide_on_mobile": false,
+                    "font_size_mobile": 28,
+                    "line_height_mobile": 0,
+                    "letter_spacing_mobile": 0,
+                    "margin_bottom_mobile": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_custom_BDMJBX",
+                "heading_AHbWdw",
+                "text_custom_VxiD7N"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_R484tP",
+            "multi_column_Hm8LpV"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_ggrk8m"
+      ],
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 0,
+        "item_spacing_tb": 0,
+        "item_spacing_mb": 0,
+        "full_width": true,
+        "color_scheme": "scheme-3fd2c3d1-d752-42b9-a4d2-17bfc10b6555",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 0
+      }
+    },
+    "hero_image_9CKj3k": {
+      "type": "hero-image",
+      "name": "t:sections.hero-image.name",
+      "settings": {
+        "image": "shopify://shop_images/Screenshot_2026-01-10_001813.png",
+        "link_img": "",
+        "target": false,
+        "image_height": "adapt_image",
+        "fixed_height": 790,
+        "image_height_mb": "adapt_image",
+        "fixed_height_mb": 300,
+        "image_behavior": "none",
+        "use_overlay": false,
+        "use_bg_content": false,
+        "content_position": "center",
+        "content_align": "left",
+        "content_position_mb": "center",
+        "content_align_mb": "center",
+        "full_width": true,
+        "boxed_fullwidth": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 0
+      }
+    }
+  },
+  "order": [
+    "custom_section_t36HPc",
+    "trust_bar_wQtGKe",
+    "marquee_FXkGAA",
+    "custom_section_bUykEL",
+    "custom_section_PWWJpi",
+    "custom_section_iftwhz",
+    "newsletter_with_image_PifeNk",
+    "newsletter_with_image_JpLnzQ",
+    "newsletter_with_image_rnWkhf",
+    "newsletter_with_image_hpBTfV",
+    "custom_section_kLcVy3",
+    "custom_section_EebLtY",
+    "c_section_yqKN78",
+    "ucg_creator_P8P96J",
+    "testimonials_8JzFUn",
+    "custom_section_xgJqwY",
+    "custom_section_8AXnGR",
+    "hero_image_9CKj3k"
+  ]
+}

@@ -1,0 +1,178 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "t:sections.name_group.header",
+  "sections": {
+    "announcement_bar_4UmcEK": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_wDBJhP": {
+          "type": "announcement",
+          "settings": {
+            "text": "<strong>SAVE UP TO 53%</strong>"
+          }
+        },
+        "announcement_PdEgmc": {
+          "type": "announcement",
+          "settings": {
+            "text": "<strong>Limited Time - New Year Sale</strong>"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_wDBJhP",
+        "announcement_PdEgmc"
+      ],
+      "custom_css": [
+        ".hdt-announcement-bar__text {font-size: 16px;}"
+      ],
+      "name": "t:sections.announcement-bar.name",
+      "settings": {
+        "design": "slider",
+        "color_scheme": "scheme-d3d44db8-3bcf-499e-a2ed-d652eaa913f1",
+        "show_close_btn": true,
+        "hdt_show_pre_next": true,
+        "show_line_separator": false,
+        "adding_border": true,
+        "au_time": 3.5,
+        "slider_pause_when_hover": true,
+        "speed": 0.3,
+        "direction": "rtl",
+        "marquee_pause_when_hover": false
+      }
+    },
+    "custom_section_8gK8gX": {
+      "type": "custom_section",
+      "blocks": {
+        "multi_row_2_gJpia6": {
+          "type": "_multi_row_2",
+          "name": "Multi row 10",
+          "settings": {
+            "rounded": "none"
+          },
+          "blocks": {
+            "multi_column_2_6WhegV": {
+              "type": "_multi_column_2",
+              "name": "Column",
+              "settings": {
+                "column_dk": "10",
+                "column_tb": "10",
+                "column_mb": "10",
+                "spacing_h_dk": 0,
+                "spacing_v_dk": 10,
+                "spacing_h_tb": 0,
+                "spacing_v_tb": 0,
+                "spacing_h_mb": 0,
+                "spacing_v_mb": 0,
+                "content_width": "auto",
+                "content_position": "center",
+                "content_position_mb": "center",
+                "alignment": "center",
+                "alignment_mb": "center",
+                "background_color": "#fed492",
+                "rounded": "none"
+              },
+              "blocks": {
+                "heading_pcRmVb": {
+                  "type": "heading",
+                  "settings": {
+                    "heading": "<p><strong>SAVE UP TO 53%</strong></p>",
+                    "hidden_br_mobile": false,
+                    "hidden_on_mobile": false,
+                    "line_height": "",
+                    "heading_size": "h_custom",
+                    "font_weight": "semibold",
+                    "text_color": "hdt-text-secondary",
+                    "font_size_heading_lg": 18,
+                    "font_size_heading_md": 18,
+                    "font_size_heading": 16,
+                    "font_weight_heading": 700,
+                    "letter_spacing_heading": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "heading_pcRmVb"
+              ]
+            }
+          },
+          "block_order": [
+            "multi_column_2_6WhegV"
+          ]
+        }
+      },
+      "block_order": [
+        "multi_row_2_gJpia6"
+      ],
+      "disabled": true,
+      "name": "t:sections.custom-section.name",
+      "settings": {
+        "item_spacing": 0,
+        "item_spacing_tb": 0,
+        "item_spacing_mb": 0,
+        "full_width": true,
+        "color_scheme": "scheme-8fdd877f-5baf-4d4e-b881-1af3d95440a0",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 0
+      }
+    },
+    "header": {
+      "type": "header-inline",
+      "custom_css": [
+        ".hdt-menu-item:first-child {border: 2px solid #ffffff; padding: 12px 30px; border-radius: 9999px;}",
+        ".hdt-site-nav_icon.hdt-site-nav_search {display: none;}"
+      ],
+      "settings": {
+        "header_layout": "logo_center",
+        "header_fullwidth": false,
+        "header_height": 94,
+        "logo": "shopify://shop_images/output-onlinepngtools.png",
+        "logo_width": 200,
+        "header_colors": "scheme-3fd2c3d1-d752-42b9-a4d2-17bfc10b6555",
+        "main_menu": "main-menu",
+        "lazy_mn": true,
+        "menu_position": "start",
+        "menu_size": "lg",
+        "menu_weight": "bold",
+        "text_transform": true,
+        "dropdown_arrow": false,
+        "active_link": false,
+        "spacing_nav": 40,
+        "open_event": "hover",
+        "header_menu_colors": "",
+        "enabled_user": true,
+        "enabled_compare": false,
+        "enabled_wishlist": false,
+        "header_height_mb": 64,
+        "logo_width_mb": 120,
+        "show_menu_mb": false,
+        "menu_categories": "customer-account-main-menu",
+        "main_menu_mobile": "main-menu",
+        "show_img_categories": false,
+        "lazy_mn_mb": true,
+        "only_click_icon": false,
+        "header_mobile_colors": "scheme-2",
+        "note_mobile": "<span class=\"hdt-inline-flex hdt-text-base hdt-font-medium\" style=\"color: rgb(var(--color-foreground));border-bottom: solid 1px rgb(var(--color-foreground));margin-bottom: 11px;\"><a href=\"https://demo-ecomus-global.myshopify.com/pages/contact-1\">Need help ?</a></span><span class=\"hdt-flex hdt-flex-col hdt-text-base hdt-font-normal\" style=\"line-height: 24px;\"><span>Address: 1234 Fashion Street, Suite 567,<br> New York, NY 10001 </span><span>Email: <b>info@fashionshop.com </b></span><span>Phone: <b>(212) 555-1234</b></span></span>",
+        "header_transparent": false,
+        "header_transparent_colors": "scheme-1",
+        "sticky_type": "on_scroll_up",
+        "sticky_glass": false
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_4UmcEK",
+    "custom_section_8gK8gX",
+    "header"
+  ]
+}
