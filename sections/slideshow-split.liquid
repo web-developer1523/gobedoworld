@@ -31,8 +31,8 @@
 #shopify-section-{{section.id}}{--section-pt:{{section.settings.padding_top}}px;--section-pb:{{section.settings.padding_bottom}}px;--section-prate:{{section.settings.padding_rate}}}
 {%- endstyle -%}
 
-<div id="{{ section.id }}"  class="hdt-s-inner" {%- unless section.index == 1 -%}hdt-reveal="fade-in"{%- endunless -%}>
-  <div class="hdt-container-full hdt-section-spacing hdt-relative hdt-ratio--cover">
+<div id="{{ section.id }}"  class="{{ section.settings.custom_class }} hdt-s-inner" {%- unless section.index == 1 -%}hdt-reveal="fade-in"{%- endunless -%}>
+  <div class="hdt-container hdt-section-spacing hdt-relative hdt-ratio--cover">
     <div class="hdt-row-grid hdt-grid-cols-1 md:hdt-grid-cols-2" style="--spacing-y:0;--spacing-x:0;">
       <hdt-slideshow isfade autoheight id="Slider-{{ section.id }}" aria-controls="Slider_sync-{{ section.id }}" class="hdt-slider hdt-slider__dots_{{ section.settings.dot_style }} no-js-hidden hdt-relative hdt-slides-1 hdt-content_main" config={{ config_main }}>
         <div class="hdt-slider__viewport">
@@ -77,6 +77,11 @@
     ]
   },
   "settings": [
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom Class"
+    },
     {
       "type": "header",
       "content": "t:sections.slideshow.settings.image_height.label"

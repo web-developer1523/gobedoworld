@@ -27,7 +27,7 @@
               "type": "_custom-liquid",
               "name": "Custom liquid",
               "settings": {
-                "liquid": "<div class=\"box-image-block\">\n<div class=\"box-text-top\">\n10 Pack\n</div>\n<div class=\"box-image\">\n<img src=\"https://cdn.shopify.com/s/files/1/0786/6364/7455/files/Screenshot_2026-01-10_215747-removebg-preview.png\">\n</div>\n<div class=\"box-text-bottom\">$2.60 each\n</div>\n</div>\n<p class=\"flavor-title-text\">Choose Flavor</p>"
+                "liquid": "<div class=\"box-image-block\">\n<div class=\"box-text-top\">\n10 Pack\n</div>\n<div class=\"box-image\">\n<img src=\"https://cdn.shopify.com/s/files/1/0786/6364/7455/files/71ygaepfLwL._SL1500.jpg\">\n</div>\n<div class=\"box-text-bottom\">$2.60 each\n</div>\n</div>\n<p class=\"flavor-title-text\">Choose Flavor</p>"
               },
               "blocks": {}
             },
@@ -327,6 +327,7 @@
       ],
       "settings": {
         "sticky_atc": true,
+        "sticky_atc_mobile_only": true,
         "product_list_fbt": [],
         "fbt_color_scheme": "",
         "color_scheme": "scheme-d3d44db8-3bcf-499e-a2ed-d652eaa913f1",
@@ -2129,7 +2130,7 @@
                   "type": "_image",
                   "name": "Image",
                   "settings": {
-                    "image": "shopify://shop_images/how-it-works-product-CqdrMeIL.png",
+                    "image": "shopify://shop_images/71oIuV6aUyL._SL1500_ecdca4ea-2902-4df8-ad09-71a08af3cc35.jpg",
                     "url": "",
                     "img_effect": "none",
                     "b_effect": "none"

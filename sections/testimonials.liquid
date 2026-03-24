@@ -14,7 +14,7 @@
     --section-prate:{{section.settings.padding_rate}}
     }
 {%- endstyle -%}
-<div id="{{ section.id }}" class="hdt-section-testimonials hdt-section-spacing hdt-s-gradient hdt-relative" color-scheme="{{ section.settings.color_scheme }}" style="--color-pr-rating:{{ section.settings.pr_rating }}">
+<div id="{{ section.id }}" class="{{section.settings.custom_class}} hdt-section-testimonials hdt-section-spacing hdt-s-gradient hdt-relative" color-scheme="{{ section.settings.color_scheme }}" style="--color-pr-rating:{{ section.settings.pr_rating }}">
   {%- if section.settings.image_bg != blank -%}
     <div class="hdt-testimonial_imagebg hdt-h-full hdt-w-full hdt-full-width-link">
       {{ section.settings.image_bg | image_url: width: section.settings.image_bg.width | image_tag: loading: 'lazy', width: section.settings.image_bg.width, height: section.settings.image_bg.height, class: 'hdt-w-full hdt-h-full hdt-object-cover', sizes: "100vw", widths: "375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840" }}
@@ -62,6 +62,11 @@
     ]
   },
   "settings": [
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "custom_class"
+    },
     {
       "type": "header",
       "content": "t:sections.all.section_general_options"

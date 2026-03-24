@@ -9,7 +9,7 @@
     --spacing-mb: {{ section.settings.item_spacing_mb }}px;
   }
 {% endstyle %}
-<div id="{{ section.id }}" class="hdt-s-inner hdt-s-gradient hdt-section-spacing hdt-relative" color-scheme="{{ section.settings.color_scheme }}" hdt-reveal="fade-in">
+<div id="{{ section.id }}" class="hdt-s-inner hdt-s-gradient hdt-section-spacing hdt-relative{% if section.settings.custom_class != '__gobedoworld_blank__' %} {{ section.settings.custom_class | escape }}{% endif %}" color-scheme="{{ section.settings.color_scheme }}" hdt-reveal="fade-in">
   <div class="hdt-container {%- if section.settings.full_width -%}-full{%- endif %}">
     {%- if section.settings.section_background != blank -%}
       {%- assign se_bg = section.settings.section_background -%}
@@ -84,6 +84,11 @@
       "id": "full_width",
       "label": "t:sections.all.full_width.label",
       "default": false
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom class"
     },
     {
       "type": "image_picker",

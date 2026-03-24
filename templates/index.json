@@ -15,7 +15,8 @@
         "multi_row_bgNqt9": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {
             "multi_column_3RELCw": {
@@ -275,7 +276,7 @@
                       "name": "t:blocks.button_custom.name",
                       "settings": {
                         "text": "HOW IT WORKS",
-                        "link": "https://gobedoworld.com/?div#how-it-works-template--21266824593631__how_it_works_GBCMtk",
+                        "link": "/?div#how-it-works-template--21266824593631__how_it_works_GBCMtk",
                         "target": "_self",
                         "font_family": "",
                         "icon_width": 0,
@@ -345,7 +346,7 @@
                   "type": "_image",
                   "name": "Image",
                   "settings": {
-                    "image": "shopify://shop_images/products-duo-DTrTagH6.png",
+                    "image": "shopify://shop_images/image_442756c1-e9f7-4208-a78a-2f9acc34d611.png",
                     "url": "",
                     "img_effect": "none",
                     "b_effect": "none"
@@ -377,6 +378,7 @@
         "item_spacing_tb": 50,
         "item_spacing_mb": 30,
         "full_width": false,
+        "custom_class": "cst-banner-slider",
         "color_scheme": "scheme-1",
         "padding_top": 30,
         "padding_bottom": 30,
@@ -430,6 +432,14 @@
             "custom_svg": "",
             "image": "shopify://shop_images/premium.png"
           }
+        },
+        "badge_wPTJEm": {
+          "type": "badge",
+          "settings": {
+            "label": "Trust badge",
+            "icon": "leaf",
+            "custom_svg": ""
+          }
         }
       },
       "block_order": [
@@ -437,7 +447,8 @@
         "badge_4i8HAH",
         "badge_66iKbP",
         "badge_CgdKDA",
-        "badge_BggMyn"
+        "badge_BggMyn",
+        "badge_wPTJEm"
       ],
       "name": "Trust bar",
       "settings": {
@@ -586,7 +597,8 @@
         "multi_row_FCcXqE": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {
             "multi_column_GLMC6a": {
@@ -614,7 +626,7 @@
                   "type": "_image",
                   "name": "Image",
                   "settings": {
-                    "image": "shopify://shop_images/3.png",
+                    "image": "shopify://shop_images/3-removebg-preview.png",
                     "url": "/products/gobedo-collagen-protein-chips?variant=48363868389599",
                     "img_effect": "none",
                     "b_effect": "none"
@@ -756,7 +768,7 @@
                   "type": "_image",
                   "name": "Image",
                   "settings": {
-                    "image": "shopify://shop_images/2_28b84d64-e1d4-4e4f-b258-0db34338ee5e.png",
+                    "image": "shopify://shop_images/2_28b84d64-e1d4-4e4f-b258-0db34338ee5e-removebg-preview.png",
                     "url": "/products/gobedo-collagen-protein-chips?variant=48363868422367",
                     "img_effect": "none",
                     "b_effect": "none"
@@ -883,7 +895,8 @@
           "type": "_multi_row",
           "name": "Multi row 12",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {}
         }
@@ -905,9 +918,10 @@
         "item_spacing_tb": 50,
         "item_spacing_mb": 30,
         "full_width": false,
+        "custom_class": "cst-sweetflex",
         "color_scheme": "scheme-1",
         "padding_top": 46,
-        "padding_bottom": 66,
+        "padding_bottom": 0,
         "padding_rate": 50
       }
     },
@@ -974,7 +988,8 @@
         "multi_row_jQPwVW": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": "cst-custom-multi-row-12"
           },
           "blocks": {
             "multi_column_Gmndae": {
@@ -1280,6 +1295,7 @@
         "item_spacing_tb": 15,
         "item_spacing_mb": 15,
         "full_width": false,
+        "custom_class": "",
         "color_scheme": "scheme-3fd2c3d1-d752-42b9-a4d2-17bfc10b6555",
         "padding_top": 100,
         "padding_bottom": 100,
@@ -1349,7 +1365,8 @@
         "multi_row_abfMgJ": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {
             "multi_column_A44Gmc": {
@@ -1732,6 +1749,7 @@
         "item_spacing_tb": 15,
         "item_spacing_mb": 15,
         "full_width": false,
+        "custom_class": "",
         "color_scheme": "scheme-1",
         "padding_top": 100,
         "padding_bottom": 100,
@@ -1816,6 +1834,7 @@
         "spacer_ipkGtJ",
         "spacer_9APyAp"
       ],
+      "disabled": true,
       "custom_css": [],
       "name": "Newsletter with image",
       "settings": {
@@ -1908,6 +1927,7 @@
         "spacer_XqzzcU",
         "spacer_jHt44D"
       ],
+      "disabled": true,
       "custom_css": [
         "@media (max-width: 767px) {.hdt-row-grid {display: grid; grid-template-columns: 1fr; } .hdt-content-newsletter-img {grid-row: 1; } .hdt-media {grid-row: 2; }}"
       ],
@@ -2002,6 +2022,7 @@
         "spacer_eJRm4k",
         "spacer_bfApmW"
       ],
+      "disabled": true,
       "name": "Newsletter with image",
       "settings": {
         "img_position": "last",
@@ -2093,6 +2114,7 @@
         "spacer_A68AKk",
         "spacer_JrjcpC"
       ],
+      "disabled": true,
       "custom_css": [
         "@media (max-width: 767px) {.hdt-row-grid {display: grid; grid-template-columns: 1fr; } .hdt-content-newsletter-img {grid-row: 1; } .hdt-media {grid-row: 2; }}"
       ],
@@ -2109,13 +2131,539 @@
         "padding_rate": 75
       }
     },
+    "slideshow_split_RPWrx7": {
+      "type": "slideshow-split",
+      "blocks": {
+        "slide_split_item_89mp8E": {
+          "type": "_slide-split-item",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2026-01-10_035236.png",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "",
+            "content_position": "center",
+            "alignment": "left",
+            "content_position_mb": "center",
+            "alignment_mb": "center"
+          },
+          "blocks": {
+            "heading_4c9XbQ": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p><strong>SKIN</strong></p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "line_height": "",
+                "heading_size": "h2",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 50,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 600,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_itYiwU": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 20,
+                "space_md": 16,
+                "space": 10
+              },
+              "blocks": {}
+            },
+            "text_db6tRe": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Been proven in various studies to help combat ageing and improve skin and hair properties.</p>",
+                "icon_source": "",
+                "icon": "car",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "xl",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "button_Ja3Nwf": {
+              "type": "button",
+              "disabled": true,
+              "settings": {
+                "label": "Shop collection",
+                "link": "shopify://collections",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "m",
+                "font_weight": "normal",
+                "font_size_btn": 14,
+                "padding_btn": 30,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 100,
+                "min_height_btn": 40,
+                "icon": "none",
+                "icon_position": "before",
+                "icon_height": 16,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_4c9XbQ",
+            "spacer_itYiwU",
+            "text_db6tRe",
+            "button_Ja3Nwf"
+          ]
+        },
+        "slide_split_item_3dcY7x": {
+          "type": "_slide-split-item",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2026-01-10_035256.png",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "",
+            "content_position": "center",
+            "alignment": "left",
+            "content_position_mb": "center",
+            "alignment_mb": "center"
+          },
+          "blocks": {
+            "heading_MAX3em": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p><strong>HAIR</strong></p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "line_height": "",
+                "heading_size": "h2",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 50,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 600,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_LmCgFi": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 20,
+                "space_md": 16,
+                "space": 10
+              },
+              "blocks": {}
+            },
+            "text_a3xwPU": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Collagen promotes hair follicle growth through amino acids and proteins. Collagen can even prevent age-related hair loss.</p>",
+                "icon_source": "",
+                "icon": "car",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "xl",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "button_c47K6A": {
+              "type": "button",
+              "disabled": true,
+              "settings": {
+                "label": "Shop collection",
+                "link": "shopify://collections",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "m",
+                "font_weight": "normal",
+                "font_size_btn": 14,
+                "padding_btn": 30,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 100,
+                "min_height_btn": 40,
+                "icon": "none",
+                "icon_position": "before",
+                "icon_height": 16,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_MAX3em",
+            "spacer_LmCgFi",
+            "text_a3xwPU",
+            "button_c47K6A"
+          ]
+        },
+        "slide_split_item_PyazDB": {
+          "type": "_slide-split-item",
+          "name": "Slide split item",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2026-01-10_035246.png",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "",
+            "content_position": "center",
+            "alignment": "left",
+            "content_position_mb": "center",
+            "alignment_mb": "center"
+          },
+          "blocks": {
+            "heading_qbBCxc": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p><strong>NAILS</strong></p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "line_height": "",
+                "heading_size": "h2",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 50,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 600,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_8A9Udr": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 20,
+                "space_md": 16,
+                "space": 10
+              },
+              "blocks": {}
+            },
+            "text_i4d79h": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Studies have shown that collagen supplements significantly improve nail growth after 3 months of treatment whilst decreasing nail peeling end nail edge irregularity.</p>",
+                "icon_source": "",
+                "icon": "car",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "xl",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_ayXCXr": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 50,
+                "space_md": 30,
+                "space": 26
+              },
+              "blocks": {}
+            },
+            "button_WHnbRe": {
+              "type": "button",
+              "disabled": true,
+              "settings": {
+                "label": "Shop collection",
+                "link": "shopify://collections",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "m",
+                "font_weight": "normal",
+                "font_size_btn": 14,
+                "padding_btn": 30,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 100,
+                "min_height_btn": 40,
+                "icon": "none",
+                "icon_position": "before",
+                "icon_height": 16,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_qbBCxc",
+            "spacer_8A9Udr",
+            "text_i4d79h",
+            "spacer_ayXCXr",
+            "button_WHnbRe"
+          ]
+        },
+        "slide_split_item_G8yygh": {
+          "type": "_slide-split-item",
+          "name": "Slide split item",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2026-01-10_035305.png",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "",
+            "content_position": "center",
+            "alignment": "left",
+            "content_position_mb": "center",
+            "alignment_mb": "center"
+          },
+          "blocks": {
+            "heading_r7AmFW": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p><strong>JOINTS</strong></p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "line_height": "",
+                "heading_size": "h2",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 50,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 600,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_963bMh": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 20,
+                "space_md": 16,
+                "space": 10
+              },
+              "blocks": {}
+            },
+            "text_VmfLjn": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Collagen is crucial for mobile joints, stable bones, healthy muscles, and strong ligaments and tendons.</p>",
+                "icon_source": "",
+                "icon": "car",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "xl",
+                "font_weight": "",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_9fLQKD": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 50,
+                "space_md": 30,
+                "space": 26
+              },
+              "blocks": {}
+            },
+            "button_jFaQmk": {
+              "type": "button",
+              "disabled": true,
+              "settings": {
+                "label": "Shop collection",
+                "link": "shopify://collections",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "m",
+                "font_weight": "normal",
+                "font_size_btn": 14,
+                "padding_btn": 30,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 100,
+                "min_height_btn": 40,
+                "icon": "none",
+                "icon_position": "before",
+                "icon_height": 16,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_r7AmFW",
+            "spacer_963bMh",
+            "text_VmfLjn",
+            "spacer_9fLQKD",
+            "button_jFaQmk"
+          ]
+        }
+      },
+      "block_order": [
+        "slide_split_item_89mp8E",
+        "slide_split_item_3dcY7x",
+        "slide_split_item_PyazDB",
+        "slide_split_item_G8yygh"
+      ],
+      "name": "t:sections.slideshow.name_2",
+      "settings": {
+        "custom_class": "cst-custom-slide-show-split",
+        "image_height": "adapt_image",
+        "fixed_height": 860,
+        "image_height_mb": "adapt_image",
+        "fixed_height_mb": 300,
+        "color_scheme": "",
+        "loop": true,
+        "auto_play": 5,
+        "pause_hover": false,
+        "navUI": false,
+        "nav_des": "default",
+        "nav_rounded_full": true,
+        "dotUI": true,
+        "dot_style": "elessi",
+        "dots_space": "small",
+        "image_position": false,
+        "image_position_mb": false,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "padding_rate": 75
+      }
+    },
+    "product_comparison_table_F7qTrT": {
+      "type": "product-comparison-table",
+      "blocks": {
+        "feature_Vf3hhD": {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Price",
+            "override_icons": "default",
+            "value_store": "$24.99",
+            "value_other": "$29.99"
+          }
+        },
+        "feature_KFi49Q": {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Protein per serving",
+            "override_icons": "default",
+            "value_store": "13g",
+            "value_other": "8g"
+          }
+        },
+        "feature_bXemWU": {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Keto friendly",
+            "override_icons": "on",
+            "value_store": "yes",
+            "value_other": "no"
+          }
+        },
+        "feature_gTF3cz": {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Carb's",
+            "override_icons": "default",
+            "value_store": "1g",
+            "value_other": "10g"
+          }
+        },
+        "feature_pQVqqT": {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Flavour",
+            "override_icons": "on",
+            "value_store": "no",
+            "value_other": "yes"
+          }
+        }
+      },
+      "block_order": [
+        "feature_Vf3hhD",
+        "feature_KFi49Q",
+        "feature_bXemWU",
+        "feature_gTF3cz",
+        "feature_pQVqqT"
+      ],
+      "name": "Product comparison table",
+      "settings": {
+        "store_product": "gobedo-collagen-protein-chips",
+        "manual_product_title": "Competitor product",
+        "manual_product_image": "shopify://shop_images/other_products.png",
+        "manual_product_url": "",
+        "show_product_headers": true,
+        "feature_column_heading": "",
+        "highlight_column": "store",
+        "show_best_badge": false,
+        "best_badge_text": "Best seller",
+        "boolean_icons": false,
+        "heading": "Compare products",
+        "subheading": "",
+        "heading_align": "center",
+        "heading_size": 36,
+        "subheading_size": 16,
+        "heading_color": "#1a1a1a",
+        "subheading_color": "#444444",
+        "color_scheme": "",
+        "color_accent": "#936dae",
+        "color_accent_text": "#ffffff",
+        "highlight_cell_bg": "#f3eef7",
+        "color_surface": "#ffffff",
+        "color_border": "#e8e4ec",
+        "color_muted": "#6b6b6b",
+        "product_header_bg": "#faf8fc",
+        "product_image_bg": "#f3eef7",
+        "product_title_color": "#1a1a1a",
+        "cell_text_color": "#333333",
+        "cell_text_highlight_color": "#2d1838",
+        "label_size": 15,
+        "body_size": 14,
+        "full_width": false,
+        "corner_radius": 16,
+        "cell_padding": 16,
+        "feature_col_min_width": 140,
+        "product_col_min_width": 160,
+        "table_min_width": 560,
+        "table_margin_top": 24,
+        "header_image_size": 96,
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
     "custom_section_kLcVy3": {
       "type": "custom-section",
       "blocks": {
         "multi_row_WBhnHC": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {
             "multi_column_VKhndd": {
@@ -2704,7 +3252,7 @@
                   "type": "_image",
                   "name": "Image",
                   "settings": {
-                    "image": "shopify://shop_images/how-it-works-product-CqdrMeIL.png",
+                    "image": "shopify://shop_images/71oIuV6aUyL._SL1500_0890477b-bf9e-43bb-9674-8686568b67c4.jpg",
                     "url": "",
                     "img_effect": "none",
                     "b_effect": "none"
@@ -2732,6 +3280,7 @@
         "item_spacing_tb": 0,
         "item_spacing_mb": 0,
         "full_width": false,
+        "custom_class": "cst-custom-collagen-chip",
         "color_scheme": "scheme-1",
         "padding_top": 30,
         "padding_bottom": 30,
@@ -2855,6 +3404,7 @@
         "item_spacing_tb": 0,
         "item_spacing_mb": 0,
         "full_width": false,
+        "custom_class": "",
         "color_scheme": "scheme-2",
         "padding_top": 80,
         "padding_bottom": 80,
@@ -3053,21 +3603,22 @@
         "p.hdt-testimonial-name.hdt-text-base.hdt-font-bold.hdt-s-text {font-size: 22px;}"
       ],
       "settings": {
+        "custom_class": "cst-testimonial-section",
         "content_align": "center",
         "testimonial_des": "2",
-        "col_dk": "4",
+        "col_dk": "3",
         "col_tb": "2",
         "col_mb": "1",
-        "navUI": true,
+        "navUI": false,
         "nav_pos": "middle_out",
         "nav_des": "default",
-        "dotUI": true,
+        "dotUI": false,
         "dis_dot": 61,
         "color_scheme": "scheme-3",
         "pr_rating": "#ff7b54",
         "section_fullwidth": false,
-        "padding_top": 80,
-        "padding_bottom": 80,
+        "padding_top": 40,
+        "padding_bottom": 50,
         "padding_rate": 75
       }
     },
@@ -3118,9 +3669,9 @@
         "heading": "How It Works",
         "subheading": "Simple steps to get the most from your daily collagen.",
         "heading_alignment": "center",
-        "heading_spacing": 32,
+        "heading_spacing": 28,
         "heading_size": 60,
-        "subheading_size": 24,
+        "subheading_size": 19,
         "steps_alignment": "center",
         "step_content_align": "center",
         "step_min_width": 200,
@@ -3152,7 +3703,8 @@
         "multi_row_FjyYJW": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {
             "multi_column_q8ihap": {
@@ -3181,7 +3733,7 @@
                   "name": "t:blocks.button_custom.name",
                   "settings": {
                     "text": "SHOP NOW",
-                    "link": "/products/Build-Your-Box",
+                    "link": "shopify://products/gobedo-collagen-protein-chips",
                     "target": "_self",
                     "font_family": "",
                     "icon_width": 0,
@@ -3228,6 +3780,7 @@
         "item_spacing_tb": 15,
         "item_spacing_mb": 15,
         "full_width": true,
+        "custom_class": "",
         "color_scheme": "scheme-1",
         "padding_top": 30,
         "padding_bottom": 30,
@@ -3240,7 +3793,8 @@
         "multi_row_ggrk8m": {
           "type": "_multi_row",
           "settings": {
-            "rounded": "none"
+            "rounded": "none",
+            "custom_class": ""
           },
           "blocks": {
             "multi_column_R484tP": {
@@ -3268,7 +3822,7 @@
                   "type": "_image",
                   "name": "Image",
                   "settings": {
-                    "image": "shopify://shop_images/Screenshot_2026-01-10_001634.png",
+                    "image": "shopify://shop_images/Screenshot_2026-01-10_001634_bbd29a0b-50ed-4315-9f2e-ba424520d6f3.png",
                     "url": "",
                     "img_effect": "none",
                     "b_effect": "none"
@@ -3391,6 +3945,7 @@
         "item_spacing_tb": 0,
         "item_spacing_mb": 0,
         "full_width": true,
+        "custom_class": "cst-collagen-people",
         "color_scheme": "scheme-3fd2c3d1-d752-42b9-a4d2-17bfc10b6555",
         "padding_top": 0,
         "padding_bottom": 0,
@@ -3401,7 +3956,7 @@
       "type": "hero-image",
       "name": "t:sections.hero-image.name",
       "settings": {
-        "image": "shopify://shop_images/Screenshot_2026-01-10_001813.png",
+        "image": "shopify://shop_images/Screenshot_2026-01-10_001813_34c19bbf-1e25-40dd-808e-75e6f05b07e2.png",
         "link_img": "",
         "target": false,
         "image_height": "adapt_image",
@@ -3435,6 +3990,8 @@
     "newsletter_with_image_JpLnzQ",
     "newsletter_with_image_rnWkhf",
     "newsletter_with_image_hpBTfV",
+    "slideshow_split_RPWrx7",
+    "product_comparison_table_F7qTrT",
     "custom_section_kLcVy3",
     "custom_section_EebLtY",
     "c_section_yqKN78",

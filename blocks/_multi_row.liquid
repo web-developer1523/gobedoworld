@@ -1,4 +1,4 @@
-<div class="hdt-grid-system hdt-grid-system-12 {{ block.settings.rounded }} hdt-oh" {{ block.shopify_attributes }}>
+<div class="hdt-grid-system hdt-grid-system-12 {{ block.settings.rounded }}{% if block.settings.custom_class != '__gobedoworld_blank__' %} {{ block.settings.custom_class | escape }}{% endif %} hdt-oh" {{ block.shopify_attributes }}>
   {% content_for 'blocks' %}
 </div>
 {% schema %}
@@ -42,6 +42,11 @@
           }
         ],
         "default": "none"
+      },
+      {
+        "type": "text",
+        "id": "custom_class",
+        "label": "Custom class"
       },
     ],
     "presets": [

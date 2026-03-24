@@ -1,0 +1,821 @@
+{%- liquid
+  assign store_product = section.settings.store_product
+  assign manual_title = section.settings.manual_product_title | strip
+  assign highlight_mode = section.settings.highlight_column | default: 'none'
+  assign col_store_hi = false
+  assign col_other_hi = false
+  if highlight_mode == 'store'
+    assign col_store_hi = true
+  elsif highlight_mode == 'other'
+    assign col_other_hi = true
+  endif
+  assign show_headers = section.settings.show_product_headers
+  assign boolean_icons = section.settings.boolean_icons
+  assign feature_heading = section.settings.feature_column_heading | strip
+-%}
+
+{%- style -%}
+  #shopify-section-{{ section.id }} {
+    --pct-pt: {{ section.settings.padding_top }}px;
+    --pct-pb: {{ section.settings.padding_bottom }}px;
+    --pct-accent: {{ section.settings.color_accent }};
+    --pct-accent-contrast: {{ section.settings.color_accent_text }};
+    --pct-border: {{ section.settings.color_border }};
+    --pct-muted: {{ section.settings.color_muted }};
+    --pct-surface: {{ section.settings.color_surface }};
+    --pct-radius: {{ section.settings.corner_radius }}px;
+    --pct-cell-pad: {{ section.settings.cell_padding }}px;
+    --pct-feature-width: {{ section.settings.feature_col_min_width }}px;
+    --pct-col-min: {{ section.settings.product_col_min_width }}px;
+    --pct-heading-size: {{ section.settings.heading_size }}px;
+    --pct-subheading-size: {{ section.settings.subheading_size }}px;
+    --pct-label-size: {{ section.settings.label_size }}px;
+    --pct-body-size: {{ section.settings.body_size }}px;
+  }
+  #shopify-section-{{ section.id }} .pct-section {
+    padding-top: var(--pct-pt);
+    padding-bottom: var(--pct-pb);
+  }
+  #shopify-section-{{ section.id }} .pct-heading {
+    font-size: var(--pct-heading-size);
+    color: {{ section.settings.heading_color }};
+  }
+  #shopify-section-{{ section.id }} .pct-subheading {
+    font-size: var(--pct-subheading-size);
+    color: {{ section.settings.subheading_color }};
+  }
+  #shopify-section-{{ section.id }} .pct-scroll {
+    margin-top: {{ section.settings.table_margin_top }}px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: var(--pct-radius);
+    border: 1px solid var(--pct-border);
+    background: var(--pct-surface);
+  }
+  /* Force real table layout (theme / app CSS sometimes sets flex/block on tr/td/th) */
+  #shopify-section-{{ section.id }} table.pct-table {
+    display: table !important;
+    width: 100%;
+    min-width: {{ section.settings.table_min_width }}px;
+    border-collapse: separate !important;
+    border-spacing: 0;
+    font-size: var(--pct-body-size);
+    table-layout: auto;
+  }
+  #shopify-section-{{ section.id }} table.pct-table thead {
+    display: table-header-group !important;
+  }
+  #shopify-section-{{ section.id }} table.pct-table tbody {
+    display: table-row-group !important;
+  }
+  #shopify-section-{{ section.id }} table.pct-table tr {
+    display: table-row !important;
+  }
+  #shopify-section-{{ section.id }} table.pct-table :is(th, td) {
+    display: table-cell !important;
+    float: none !important;
+    box-sizing: border-box;
+  }
+  #shopify-section-{{ section.id }} .pct-table caption {
+    caption-side: top;
+    text-align: {{ section.settings.heading_align }};
+    padding: 0 0 1rem;
+  }
+  #shopify-section-{{ section.id }} .pct-th,
+  #shopify-section-{{ section.id }} .pct-td {
+    padding: var(--pct-cell-pad);
+    vertical-align: middle;
+    border-bottom: 1px solid var(--pct-border);
+    text-align: center;
+  }
+  #shopify-section-{{ section.id }} .pct-th--feature,
+  #shopify-section-{{ section.id }} .pct-td--feature {
+    text-align: start;
+    font-weight: 600;
+    font-size: var(--pct-label-size);
+    min-width: var(--pct-feature-width);
+    width: var(--pct-feature-width);
+    max-width: min(40vw, 280px);
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: var(--pct-surface);
+    box-shadow: 1px 0 0 var(--pct-border);
+  }
+  #shopify-section-{{ section.id }} .pct-th--product {
+    min-width: var(--pct-col-min);
+    background: {{ section.settings.product_header_bg }};
+  }
+  #shopify-section-{{ section.id }} .pct-th--product.pct-col--highlight {
+    background: var(--pct-accent);
+    color: var(--pct-accent-contrast);
+  }
+  #shopify-section-{{ section.id }} .pct-td--product.pct-col--highlight {
+    background: {{ section.settings.highlight_cell_bg }};
+  }
+  #shopify-section-{{ section.id }} .pct-product-img {
+    width: {{ section.settings.header_image_size }}px;
+    height: {{ section.settings.header_image_size }}px;
+    object-fit: contain;
+    border-radius: 10%;
+    margin: 0 auto 0.5rem;
+    display: block;
+    background: {{ section.settings.product_image_bg }};
+  }
+  #shopify-section-{{ section.id }} .pct-product-title {
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 0.35rem;
+    color: inherit;
+    text-decoration: none;
+  }
+  #shopify-section-{{ section.id }} .pct-th--product:not(.pct-col--highlight) .pct-product-title {
+    color: {{ section.settings.product_title_color }};
+  }
+  #shopify-section-{{ section.id }} .pct-badge {
+    display: inline-block;
+    margin-top: 0.35rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    background: var(--pct-accent-contrast);
+    color: var(--pct-accent);
+  }
+  #shopify-section-{{ section.id }} .pct-th--product.pct-col--highlight .pct-badge {
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--pct-accent);
+  }
+  #shopify-section-{{ section.id }} .pct-empty-cell {
+    color: var(--pct-muted);
+  }
+  #shopify-section-{{ section.id }} .pct-cell-inner {
+    color: {{ section.settings.cell_text_color }};
+  }
+  #shopify-section-{{ section.id }} .pct-col--highlight .pct-cell-inner {
+    color: {{ section.settings.cell_text_highlight_color }};
+  }
+  #shopify-section-{{ section.id }} .pct-td--product .pct-cell-inner img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+  }
+  #shopify-section-{{ section.id }} .pct-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--pct-accent);
+  }
+  #shopify-section-{{ section.id }} .pct-col--highlight .pct-icon {
+    color: var(--pct-accent-contrast);
+  }
+  #shopify-section-{{ section.id }} .pct-tbody tr:last-child .pct-td,
+  #shopify-section-{{ section.id }} .pct-tbody tr:last-child .pct-th {
+    border-bottom: none;
+  }
+  @media (max-width: 749px) {
+    #shopify-section-{{ section.id }} .pct-th--feature,
+    #shopify-section-{{ section.id }} .pct-td--feature {
+      max-width: 42vw;
+    }
+  }
+{%- endstyle -%}
+
+{%- comment -%} Renders one cell: HTML from admin, or yes/no icons when enabled {%- endcomment -%}
+{%- capture pct_icon_check -%}
+  <span class="pct-icon pct-icon--check" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+  </span>
+{%- endcapture -%}
+{%- capture pct_icon_cross -%}
+  <span class="pct-icon pct-icon--cross" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </span>
+{%- endcapture -%}
+
+<div class="pct-section hdt-section-spacing hdt-s-gradient" color-scheme="{{ section.settings.color_scheme }}">
+  <div class="hdt-container{% if section.settings.full_width %}-full{% endif %}">
+    {%- if section.settings.heading != blank or section.settings.subheading != blank -%}
+      <div class="pct-intro hdt-text-{{ section.settings.heading_align }}">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="pct-heading hdt-margin-bottom-sm">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.subheading != blank -%}
+          <p class="pct-subheading hdt-margin-bottom-0">{{ section.settings.subheading | escape }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    {%- if store_product == blank -%}
+      {%- if request.design_mode -%}
+        <p class="pct-empty">Select your store product (left column). Add the other product’s name, optional image, and row values in the section settings and blocks.</p>
+      {%- endif -%}
+    {%- else -%}
+      <div class="pct-scroll" role="region" aria-label="{{ section.settings.heading | default: 'Product comparison' | escape }}" tabindex="0">
+        <table class="pct-table">
+          <thead>
+            {%- liquid
+              assign sp_img = store_product.featured_image
+              if sp_img == blank and store_product.featured_media != blank
+                if store_product.featured_media.media_type == 'image'
+                  assign sp_img = store_product.featured_media
+                else
+                  assign sp_img = store_product.featured_media.preview_image
+                endif
+              endif
+            -%}
+            {%- if show_headers -%}
+              <tr>
+                <th class="pct-th pct-th--feature" scope="col">
+                  {%- if feature_heading != blank -%}
+                    <span>{{ feature_heading | escape }}</span>
+                  {%- else -%}
+                    <span class="sr-only">Features</span>
+                  {%- endif -%}
+                </th>
+                <th class="pct-th pct-th--product{% if col_store_hi %} pct-col--highlight{% endif %}" scope="col">
+                  {%- if sp_img != blank -%}
+                    <a href="{{ store_product.url }}" class="pct-product-link">
+                      {{ sp_img | image_url: width: 360 | image_tag: loading: 'lazy', widths: '120, 180, 240, 360', sizes: '(max-width: 749px) 120px, 160px', class: 'pct-product-img', alt: store_product.title | escape }}
+                    </a>
+                  {%- endif -%}
+                  <a href="{{ store_product.url }}" class="pct-product-title">{{ store_product.title | escape }}</a>
+                  {%- if section.settings.show_best_badge and col_store_hi and section.settings.best_badge_text != blank -%}
+                    <span class="pct-badge">{{ section.settings.best_badge_text | escape }}</span>
+                  {%- endif -%}
+                </th>
+                <th class="pct-th pct-th--product pct-th--manual{% if col_other_hi %} pct-col--highlight{% endif %}" scope="col">
+                  {%- if section.settings.manual_product_image != blank -%}
+                    {%- if section.settings.manual_product_url != blank -%}
+                      <a href="{{ section.settings.manual_product_url }}" class="pct-product-link">
+                        {{ section.settings.manual_product_image | image_url: width: 360 | image_tag: loading: 'lazy', widths: '120, 180, 240, 360', sizes: '(max-width: 749px) 120px, 160px', class: 'pct-product-img', alt: manual_title | default: 'Product' | escape }}
+                      </a>
+                    {%- else -%}
+                      {{ section.settings.manual_product_image | image_url: width: 360 | image_tag: loading: 'lazy', widths: '120, 180, 240, 360', sizes: '(max-width: 749px) 120px, 160px', class: 'pct-product-img', alt: manual_title | default: 'Product' | escape }}
+                    {%- endif -%}
+                  {%- endif -%}
+                  {%- assign other_heading = manual_title | default: '' -%}
+                  {%- if other_heading == blank -%}
+                    {%- assign other_heading = 'Other product' -%}
+                  {%- endif -%}
+                  {%- if section.settings.manual_product_url != blank -%}
+                    <a href="{{ section.settings.manual_product_url }}" class="pct-product-title">{{ other_heading | escape }}</a>
+                  {%- else -%}
+                    <span class="pct-product-title">{{ other_heading | escape }}</span>
+                  {%- endif -%}
+                  {%- if section.settings.show_best_badge and col_other_hi and section.settings.best_badge_text != blank -%}
+                    <span class="pct-badge">{{ section.settings.best_badge_text | escape }}</span>
+                  {%- endif -%}
+                </th>
+              </tr>
+            {%- else -%}
+              <tr>
+                <th class="pct-th pct-th--feature" scope="col">
+                  {%- if feature_heading != blank -%}
+                    {{ feature_heading | escape }}
+                  {%- endif -%}
+                </th>
+                <th class="pct-th pct-th--product{% if col_store_hi %} pct-col--highlight{% endif %}" scope="col">
+                  <span class="pct-product-title">{{ store_product.title | escape }}</span>
+                  {%- if section.settings.show_best_badge and col_store_hi and section.settings.best_badge_text != blank -%}
+                    <span class="pct-badge">{{ section.settings.best_badge_text | escape }}</span>
+                  {%- endif -%}
+                </th>
+                <th class="pct-th pct-th--product{% if col_other_hi %} pct-col--highlight{% endif %}" scope="col">
+                  {%- liquid
+                    assign other_heading = manual_title
+                    if other_heading == blank
+                      assign other_heading = 'Other product'
+                    endif
+                  -%}
+                  <span class="pct-product-title">{{ other_heading | escape }}</span>
+                  {%- if section.settings.show_best_badge and col_other_hi and section.settings.best_badge_text != blank -%}
+                    <span class="pct-badge">{{ section.settings.best_badge_text | escape }}</span>
+                  {%- endif -%}
+                </th>
+              </tr>
+            {%- endif -%}
+          </thead>
+          <tbody class="pct-tbody">
+            {%- for block in section.blocks -%}
+              {%- case block.type -%}
+                {%- when 'feature' -%}
+                  <tr {{ block.shopify_attributes }}>
+                    <th class="pct-td pct-td--feature" scope="row">{{ block.settings.feature_label | escape }}</th>
+                    {%- for i in (1..2) -%}
+                      {%- liquid
+                        if forloop.first
+                          assign cell_raw = block.settings.value_store
+                          assign is_hi = col_store_hi
+                        else
+                          assign cell_raw = block.settings.value_other
+                          assign is_hi = col_other_hi
+                        endif
+                        assign cell_strip = cell_raw | strip
+                        assign cell_lower = cell_strip | downcase
+                        assign icon_mode = block.settings.override_icons
+                        if icon_mode == 'default'
+                          assign show_cell_icons = boolean_icons
+                        elsif icon_mode == 'on'
+                          assign show_cell_icons = true
+                        else
+                          assign show_cell_icons = false
+                        endif
+                      -%}
+                      <td class="pct-td pct-td--product{% if is_hi %} pct-col--highlight{% endif %}">
+                        <div class="pct-cell-inner">
+                          {%- if cell_strip == blank -%}
+                            <span class="pct-empty-cell">—</span>
+                          {%- elsif show_cell_icons -%}
+                            {%- if cell_lower == 'yes' or cell_lower == 'y' or cell_lower == 'true' or cell_lower == '1' or cell_lower == '✓' or cell_lower == 'check' -%}
+                              {{ pct_icon_check }}
+                            {%- elsif cell_lower == 'no' or cell_lower == 'n' or cell_lower == 'false' or cell_lower == '0' or cell_lower == '✗' or cell_lower == 'x' -%}
+                              {{ pct_icon_cross }}
+                            {%- else -%}
+                              {{ cell_strip }}
+                            {%- endif -%}
+                          {%- else -%}
+                            {{ cell_strip }}
+                          {%- endif -%}
+                        </div>
+                      </td>
+                    {%- endfor -%}
+                  </tr>
+                {%- when 'richtext_row' -%}
+                  <tr {{ block.shopify_attributes }}>
+                    <th class="pct-td pct-td--feature" scope="row">{{ block.settings.feature_label | escape }}</th>
+                    {%- for i in (1..2) -%}
+                      {%- liquid
+                        if forloop.first
+                          assign cell_html = block.settings.html_store
+                          assign is_hi = col_store_hi
+                        else
+                          assign cell_html = block.settings.html_other
+                          assign is_hi = col_other_hi
+                        endif
+                      -%}
+                      <td class="pct-td pct-td--product{% if is_hi %} pct-col--highlight{% endif %}">
+                        <div class="pct-cell-inner pct-cell-inner--richtext">
+                          {%- if cell_html != blank -%}
+                            {{ cell_html }}
+                          {%- else -%}
+                            <span class="pct-empty-cell">—</span>
+                          {%- endif -%}
+                        </div>
+                      </td>
+                    {%- endfor -%}
+                  </tr>
+              {%- endcase -%}
+            {%- endfor -%}
+          </tbody>
+        </table>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Product comparison table",
+  "tag": "section",
+  "class": "hdt-section hdt-section-product-comparison",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Your store product (left column)"
+    },
+    {
+      "type": "product",
+      "id": "store_product",
+      "label": "Product from your store"
+    },
+    {
+      "type": "header",
+      "content": "Other product (manual column)"
+    },
+    {
+      "type": "text",
+      "id": "manual_product_title",
+      "label": "Product name",
+      "default": "Competitor product",
+      "info": "Shown as the column heading. This product is not from your catalog."
+    },
+    {
+      "type": "image_picker",
+      "id": "manual_product_image",
+      "label": "Product image (optional)"
+    },
+    {
+      "type": "url",
+      "id": "manual_product_url",
+      "label": "Link (optional)",
+      "info": "If set, the image and title link here (e.g. external site)."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_product_headers",
+      "label": "Show product images in header",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "feature_column_heading",
+      "label": "First column heading (optional)",
+      "info": "Shown above feature labels when headers are visible."
+    },
+    {
+      "type": "header",
+      "content": "Highlight “Best” column"
+    },
+    {
+      "type": "select",
+      "id": "highlight_column",
+      "label": "Highlighted column",
+      "default": "store",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "store", "label": "Your store product" },
+        { "value": "other", "label": "Other (manual) product" }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "show_best_badge",
+      "label": "Show badge on highlighted column",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "best_badge_text",
+      "label": "Badge text",
+      "default": "Best seller"
+    },
+    {
+      "type": "header",
+      "content": "Icons"
+    },
+    {
+      "type": "checkbox",
+      "id": "boolean_icons",
+      "label": "Convert yes/no text to icons (plain rows)",
+      "default": false,
+      "info": "For “Plain text” rows: yes, y, true, 1, ✓ → check; no, n, false, 0, ✗ → X."
+    },
+    {
+      "type": "header",
+      "content": "Section heading"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Compare products"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading"
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "Heading alignment",
+      "default": "center",
+      "options": [
+        { "value": "start", "label": "Left" },
+        { "value": "center", "label": "Center" },
+        { "value": "end", "label": "Right" }
+      ]
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "min": 20,
+      "max": 56,
+      "step": 1,
+      "unit": "px",
+      "label": "Heading size",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "subheading_size",
+      "min": 12,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Subheading size",
+      "default": 16
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "subheading_color",
+      "label": "Subheading color",
+      "default": "#444444"
+    },
+    {
+      "type": "header",
+      "content": "Colors & surface"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    },
+    {
+      "type": "color",
+      "id": "color_accent",
+      "label": "Accent (highlight column)",
+      "default": "#936DAE"
+    },
+    {
+      "type": "color",
+      "id": "color_accent_text",
+      "label": "Text on accent",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "highlight_cell_bg",
+      "label": "Highlighted column (body cells)",
+      "default": "#f3eef7",
+      "info": "Background for cells in the highlighted product column."
+    },
+    {
+      "type": "color",
+      "id": "color_surface",
+      "label": "Table background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "color_border",
+      "label": "Borders",
+      "default": "#e8e4ec"
+    },
+    {
+      "type": "color",
+      "id": "color_muted",
+      "label": "Muted text",
+      "default": "#6b6b6b"
+    },
+    {
+      "type": "color",
+      "id": "product_header_bg",
+      "label": "Product header background",
+      "default": "#faf8fc"
+    },
+    {
+      "type": "color",
+      "id": "product_image_bg",
+      "label": "Image circle background",
+      "default": "#f3eef7"
+    },
+    {
+      "type": "color",
+      "id": "product_title_color",
+      "label": "Product title (non-highlight)",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "cell_text_color",
+      "label": "Cell text",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "cell_text_highlight_color",
+      "label": "Cell text (highlight column)",
+      "default": "#2d1838"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "label_size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "label": "Feature label size",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "min": 12,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Cell text size",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "checkbox",
+      "id": "full_width",
+      "label": "Full width",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "corner_radius",
+      "min": 0,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Table corner radius",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "cell_padding",
+      "min": 8,
+      "max": 28,
+      "step": 1,
+      "unit": "px",
+      "label": "Cell padding",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "feature_col_min_width",
+      "min": 100,
+      "max": 240,
+      "step": 4,
+      "unit": "px",
+      "label": "Feature column min width",
+      "default": 140
+    },
+    {
+      "type": "range",
+      "id": "product_col_min_width",
+      "min": 120,
+      "max": 220,
+      "step": 4,
+      "unit": "px",
+      "label": "Product column min width",
+      "default": 160
+    },
+    {
+      "type": "range",
+      "id": "table_min_width",
+      "min": 480,
+      "max": 1200,
+      "step": 20,
+      "unit": "px",
+      "label": "Table minimum width (scroll on small screens)",
+      "default": 560
+    },
+    {
+      "type": "range",
+      "id": "table_margin_top",
+      "min": 0,
+      "max": 64,
+      "step": 2,
+      "unit": "px",
+      "label": "Space above table",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "header_image_size",
+      "min": 64,
+      "max": 160,
+      "step": 4,
+      "unit": "px",
+      "label": "Header image size",
+      "default": 96
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature row (plain text)",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature_label",
+          "label": "Feature title",
+          "default": "Feature"
+        },
+        {
+          "type": "select",
+          "id": "override_icons",
+          "label": "Yes/no icons for this row",
+          "default": "default",
+          "options": [
+            { "value": "default", "label": "Use section default" },
+            { "value": "on", "label": "On" },
+            { "value": "off", "label": "Off" }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "value_store",
+          "label": "Value — your store product"
+        },
+        {
+          "type": "text",
+          "id": "value_other",
+          "label": "Value — other product (manual)"
+        }
+      ]
+    },
+    {
+      "type": "richtext_row",
+      "name": "Feature row (HTML)",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature_label",
+          "label": "Feature title",
+          "default": "Feature"
+        },
+        {
+          "type": "html",
+          "id": "html_store",
+          "label": "HTML — your store product",
+          "info": "Safe HTML from admin: text, inline images, simple markup."
+        },
+        {
+          "type": "html",
+          "id": "html_other",
+          "label": "HTML — other product (manual)"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 50,
+  "presets": [
+    {
+      "name": "Product comparison table",
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Price",
+            "value_store": "$24.99",
+            "value_other": "$29.99"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Protein per serving",
+            "value_store": "10g",
+            "value_other": "8g"
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "feature_label": "Keto friendly",
+            "value_store": "yes",
+            "value_other": "no",
+            "override_icons": "on"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -39,11 +39,14 @@
   }
   #shopify-section-{{ section.id }} .hiw-steps {
     /* gap: var(--hiw-step-gap); */
-
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     row-gap: 20%;
-    column-gap: 20%;
+    column-gap: 0%;
+    column-gap: 10%;
+    max-width: 80%;
+    width: 100%;
+    margin: 0 auto;
   }
   #shopify-section-{{ section.id }} .hiw-step__number {
     width: 28px;
